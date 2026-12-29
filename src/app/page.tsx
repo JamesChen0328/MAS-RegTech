@@ -1,0 +1,173 @@
+import Link from "next/link";
+import { FullDisclaimer } from "@/components/FullDisclaimer";
+import { formatSnapshotSgt } from "@/lib/format";
+import { loadDemoData } from "@/lib/load-data";
+
+export default async function HomePage() {
+  const { poll, memosFile, mapping } = await loadDemoData();
+  const snippetCount = memosFile.memos.reduce((n, memo) => n + memo.evidence.length, 0);
+
+  return (
+    <main id="main">
+      <section className="hero">
+        <div className="wrap hero-grid">
+          <div>
+            <p className="eyebrow">Payment Services Act · MPI / SPI compliance intelligence</p>
+            <h1>Citation-grounded MAS monitoring for licensed payment institutions and the practices that advise them.</h1>
+            <p className="hero-copy">
+              MAS RegTech &amp; Policy-Mapping helps Major Payment Institutions, Standard Payment Institutions, and
+              boutique Singapore compliance consultancies separate binding Notices from non-binding consultations, inspect
+              official mas.gov.sg sources, and prepare board material that remains subject to human MLRO sign-off.
+            </p>
+            <div className="hero-actions">
+              <Link className="btn" href="/radar">
+                Open MAS Radar
+              </Link>
+              <Link className="btn secondary" href="/beta">
+                Request unpaid beta access
+              </Link>
+            </div>
+          </div>
+          <aside className="hero-panel" aria-label="Verified snapshot figures">
+            <p className="eyebrow">Verified snapshot</p>
+            <p className="snapshot-date">{formatSnapshotSgt(poll.poll_metadata.generated_at)}</p>
+            <p className="mono snapshot-stamp">{poll.poll_metadata.generated_at}</p>
+            <dl>
+              <div>
+                <dt>{poll.poll_metadata.record_count}</dt>
+                <dd>mas.gov.sg records</dd>
+              </div>
+              <div>
+                <dt>{memosFile.memos.length}</dt>
+                <dd>2026 impact memos</dd>
+              </div>
+              <div>
+                <dt>{snippetCount}</dt>
+                <dd>verbatim MAS snippets</dd>
+              </div>
+              <div>
+                <dt>{mapping.mappings.length}</dt>
+                <dd>SYNTHETIC DEMO POLICY rows</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <FullDisclaimer />
+        </div>
+      </section>
+
+      <section className="section" id="how-it-works">
+        <div className="wrap">
+          <p className="eyebrow">How it works</p>
+          <h2>A review workflow built around official sources and human sign-off.</h2>
+          <ol className="steps">
+            <li>
+              <span>01</span>
+              <h3>Collect official publications</h3>
+              <p>Records are drawn from mas.gov.sg and retained with canonical URLs, SHA-256 hashes, and SGT retrieval timestamps.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <h3>Classify binding status</h3>
+              <p>Each item is tagged BINDING, GUIDANCE, NON_BINDING_CONSULTATION, or ENFORCEMENT_RECORD so consultations are never presented as active obligations.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <h3>Cite verbatim text</h3>
+              <p>Impact memos keep MAS source excerpts visually separate from analytical commentary, with locators a reviewer can check.</p>
+            </li>
+            <li>
+              <span>04</span>
+              <h3>Hold for MLRO review</h3>
+              <p>Policy-mapping rows remain pending human review and close with the Compliance Officer / MLRO sign-off block.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section className="section section-alt" id="capabilities">
+        <div className="wrap">
+          <p className="eyebrow">Product capabilities</p>
+          <h2>Three working views for regulatory review.</h2>
+          <div className="capability-grid">
+            <article>
+              <h3>MAS Radar</h3>
+              <p>
+                Search and filter {poll.poll_metadata.record_count} verified records by category and binding status, sort by
+                date, and inspect hashes, timestamps, and official source links.
+              </p>
+              <Link href="/radar">Open MAS Radar</Link>
+            </article>
+            <article>
+              <h3>Impact Memos</h3>
+              <p>
+                Review {memosFile.memos.length} 2026 PSA, AML/CFT, and TRM memos with board summaries, action checklists,
+                and {snippetCount} verbatim source snippets.
+              </p>
+              <Link href="/memos">Open Impact Memos</Link>
+            </article>
+            <article>
+              <h3>Policy-Mapping</h3>
+              <p>
+                Inspect a {mapping.mappings.length}-row matrix labelled SYNTHETIC DEMO POLICY, filter by gap status, and
+                export the current view as CSV.
+              </p>
+              <Link href="/mapping">Open Policy-Mapping</Link>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="section" id="methodology">
+        <div className="wrap split">
+          <div>
+            <p className="eyebrow">Trust and methodology</p>
+            <h2>Evidence stays attached to the official MAS source.</h2>
+            <p>
+              The product is a regulatory intelligence and internal workflow aid. It does not provide legal advice, and it
+              does not replace review by an MLRO, Compliance Officer, or qualified counsel.
+            </p>
+          </div>
+          <ul className="method-list">
+            <li>Canonical links resolve to official mas.gov.sg publications.</li>
+            <li>Consultation papers carry a distinct NON_BINDING_CONSULTATION badge.</li>
+            <li>Memo excerpts are stored as verbatim snippets with source locators.</li>
+            <li>Every mapping row remains PENDING_MLRO_REVIEW until a human reviewer signs off.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="section section-alt" id="privacy">
+        <div className="wrap split">
+          <div>
+            <p className="eyebrow">Data and privacy</p>
+            <h2>Public regulatory texts, labelled synthetic policy samples, and no stored beta submissions.</h2>
+          </div>
+          <ul className="method-list">
+            <li>The radar and memos use public mas.gov.sg publications only.</li>
+            <li>The policy matrix is fictional sample material and is labelled SYNTHETIC DEMO POLICY.</li>
+            <li>Customer KYC files, transaction logs, and live client policies are outside this hosted demonstration.</li>
+            <li>The unpaid beta form prepares a summary in the browser and does not store submissions on a server.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="section cta-band">
+        <div className="wrap cta-inner">
+          <div>
+            <p className="eyebrow">Unpaid design-partner beta</p>
+            <h2>Evaluate the workflow with an MPI / SPI compliance team or a Singapore consultancy.</h2>
+            <p>S$0 fees, zero invoicing, and zero commercial obligation. The verified pilot window is 14–30 days.</p>
+          </div>
+          <Link className="btn" href="/beta">
+            Request 14-Day Beta Pilot
+          </Link>
+        </div>
+      </section>
+    </main>
+  );
+}

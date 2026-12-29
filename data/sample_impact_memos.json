@@ -1,0 +1,900 @@
+{
+  "dataset": "sample_impact_memos",
+  "generated_for": "Week 1 PoC - MAS RegTech & Policy-Mapping SaaS (beachhead: MAS-licensed MPI/SPI under the Payment Services Act 2019)",
+  "disclaimer": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting.",
+  "memos": [
+    {
+      "memo_id": "MEMO-01",
+      "document_id": null,
+      "document_id_note": "MAS enforcement actions are not assigned a notice/circular number; identified by official URL and issue date.",
+      "title": "MAS Imposes Composition Penalties against Six Major Payment Institutions",
+      "document_type": "Enforcement Actions",
+      "official_url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "publication_date": "2026-12-23",
+      "last_revised_date": null,
+      "effective_date": null,
+      "effective_date_note": "Not applicable / not stated: enforcement publication; no effective date is stated on the source page.",
+      "applies_to": [
+        "Major Payment Institution"
+      ],
+      "themes": [
+        "PSA/Payments",
+        "AML-CFT"
+      ],
+      "source_files": [
+        {
+          "path": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.html",
+          "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+          "format": "html",
+          "role": "original source page"
+        },
+        {
+          "path": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.txt",
+          "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+          "format": "text",
+          "role": "visible text extracted from <main> of the source page"
+        }
+      ],
+      "evidence": [
+        {
+          "snippet_id": "E1",
+          "verbatim_text": "The Monetary Authority of Singapore (MAS) has imposed composition penalties amounting to S$1,320,000 in total on six Major Payment Institutions (MPIs) for breaches of MAS’ Anti-Money Laundering and Countering the Financing of Terrorism (AML/CFT) requirements.",
+          "source_file": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.txt",
+          "reference": "Opening paragraph (Singapore, 23 December 2026)",
+          "verbatim_quote": "The Monetary Authority of Singapore (MAS) has imposed composition penalties amounting to S$1,320,000 in total on six Major Payment Institutions (MPIs) for breaches of MAS’ Anti-Money Laundering and Countering the Financing of Terrorism (AML/CFT) requirements.",
+          "source_locator": "Opening paragraph (Singapore, 23 December 2026)"
+        },
+        {
+          "snippet_id": "E2",
+          "verbatim_text": "The breaches were identified during MAS’ examinations of the MPIs’ compliance with the requirements of MAS Notice PSN01 on the Prevention of Money Laundering and Countering the Financing of Terrorism – Specified Payment Services.",
+          "source_file": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.txt",
+          "reference": "Paragraph 2",
+          "verbatim_quote": "The breaches were identified during MAS’ examinations of the MPIs’ compliance with the requirements of MAS Notice PSN01 on the Prevention of Money Laundering and Countering the Financing of Terrorism – Specified Payment Services.",
+          "source_locator": "Paragraph 2"
+        },
+        {
+          "snippet_id": "E3",
+          "verbatim_text": "Screen customers and relevant parties of customers against relevant ML/TF information sources for the purposes of determining if there were any ML/TF risks when establishing business relations with its customers",
+          "source_file": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.txt",
+          "reference": "Paragraph 3(d) (Fast and Safe Remittance Pte Ltd); similar screening failures at paragraphs 4(a), 5(a), 6(b), 7(a)",
+          "verbatim_quote": "Screen customers and relevant parties of customers against relevant ML/TF information sources for the purposes of determining if there were any ML/TF risks when establishing business relations with its customers",
+          "source_locator": "Paragraph 3(d) (Fast and Safe Remittance Pte Ltd); similar screening failures at paragraphs 4(a), 5(a), 6(b), 7(a)"
+        },
+        {
+          "snippet_id": "E4",
+          "verbatim_text": "Include wire transfer originator information in the message or payment instructions for cross-border wire transfers, as the ordering institution.",
+          "source_file": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.txt",
+          "reference": "Paragraph 3(e); repeated at paragraphs 4(d), 5(c), 6(c) and 8",
+          "verbatim_quote": "Include wire transfer originator information in the message or payment instructions for cross-border wire transfers, as the ordering institution.",
+          "source_locator": "Paragraph 3(e); repeated at paragraphs 4(d), 5(c), 6(c) and 8"
+        },
+        {
+          "snippet_id": "E5",
+          "verbatim_text": "MAS expects the senior management of financial institutions to play an active role to oversee the implementation of adequate AML/CFT controls and ensure the sustained effectiveness of their remediation measures.",
+          "source_file": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.txt",
+          "reference": "Paragraph 10",
+          "verbatim_quote": "MAS expects the senior management of financial institutions to play an active role to oversee the implementation of adequate AML/CFT controls and ensure the sustained effectiveness of their remediation measures.",
+          "source_locator": "Paragraph 10"
+        },
+        {
+          "snippet_id": "E6",
+          "verbatim_text": "Each breach of Notice PSN01 is an offence punishable under section 27B(2) of the Monetary Authority of Singapore Act (Cap. 186) or the Monetary Authority of Singapore Act 1970 (MAS Act 1970) and/or section 16(4) of the Financial Services and Markets Act 2022 (FSMA) where the maximum prescribed fine is $1,000,000 per offence.",
+          "source_file": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.txt",
+          "reference": "Additional Information: Composition of AML/CFT offences",
+          "verbatim_quote": "Each breach of Notice PSN01 is an offence punishable under section 27B(2) of the Monetary Authority of Singapore Act (Cap. 186) or the Monetary Authority of Singapore Act 1970 (MAS Act 1970) and/or section 16(4) of the Financial Services and Markets Act 2022 (FSMA) where the maximum prescribed fine is $1,000,000 per offence.",
+          "source_locator": "Additional Information: Composition of AML/CFT offences"
+        }
+      ],
+      "change_summary": {
+        "nature_of_change": "Enforcement outcome (not a new rule): MAS imposed composition penalties totalling S$1,320,000 on six MPIs licensed for cross-border money transfer services for breaches of MAS Notice PSN01 identified during MAS examinations.",
+        "key_obligations_or_findings": [
+          "Failures to obtain customer residential / registered or business address information (paras 3(a), 6(a)).",
+          "Failure to identify the natural person appointed to act on behalf of customers and to inquire whether any beneficial owner exists (para 3(b)-(c)).",
+          "Failures to screen customers and relevant parties against relevant ML/TF information sources when establishing business relations (paras 3(d), 4(a), 5(a), 6(b), 7(a)).",
+          "Failures to establish source of wealth / source of funds for higher-risk customers and for beneficial owners who were PEPs or PEP family members (paras 4(b)-(c), 7(b)); failure to perform enhanced CDD on higher-risk customers (para 5(b)).",
+          "Failures to include wire transfer originator information in cross-border wire transfers as the ordering institution (paras 3(e), 4(d), 5(c), 6(c), 8).",
+          "MAS will publish an information paper on common issues, supervisory expectations and areas for improvement from its recent series of MPI examinations (para 11) - watch item."
+        ],
+        "who_is_affected": [
+          "MPI (cross-border money transfer)",
+          "SPI providing specified payment services under PSN01 (same notice obligations)"
+        ]
+      },
+      "board_impact_memo": {
+        "executive_summary": "On 23 December 2026 MAS announced composition penalties totalling S$1,320,000 against six Major Payment Institutions for breaches of MAS Notice PSN01. The breaches centred on customer due diligence (address collection, beneficial ownership, screening), enhanced CDD / source of wealth and source of funds for higher-risk customers and PEPs, and inclusion of wire transfer originator information in cross-border wire transfers. MAS emphasised senior management oversight of AML/CFT controls and remediation, and said it will publish an information paper on common issues from its MPI examinations.",
+        "regulatory_risk": "Each PSN01 breach is an offence with a maximum prescribed fine of $1,000,000 per offence (Additional Information). Recurring findings across six MPIs indicate supervisory focus on CDD, screening, ECDD and wire transfer information for cross-border money transfer providers.",
+        "operational_impact": "Cross-border money transfer MPIs/SPIs should test whether onboarding captures required customer identification data and beneficial ownership, whether screening is performed at establishment of business relations, whether ECDD/SOW/SOF is evidenced for higher-risk customers, and whether payment messages carry originator information.",
+        "recommended_board_oversight_actions": [
+          "Commission an independent gap review of PSN01 CDD, screening, ECDD and wire-transfer information controls against the breach types listed in the publication.",
+          "Require senior management to report remediation status and control-effectiveness testing to the Board / Risk Committee.",
+          "Track the forthcoming MAS information paper on MPI examination findings (para 11) and re-assess gaps when published."
+        ]
+      },
+      "mlro_action_checklist": [
+        {
+          "action": "Sample recent cross-border onboarding files to confirm customer address information, natural person acting on behalf of the customer, and beneficial-owner inquiry are captured.",
+          "owner": "MLRO / Compliance",
+          "priority": "High",
+          "evidence_artifact": "CDD file-testing worksheet",
+          "related_evidence": [
+            "E2"
+          ]
+        },
+        {
+          "action": "Verify screening of customers and relevant parties against ML/TF information sources is performed when establishing business relations, with retained screening records.",
+          "owner": "Compliance Operations",
+          "priority": "High",
+          "evidence_artifact": "Screening logs and exception reports",
+          "related_evidence": [
+            "E3"
+          ]
+        },
+        {
+          "action": "Review ECDD files for higher-risk customers and PEP-related beneficial owners for documented SOW/SOF.",
+          "owner": "MLRO",
+          "priority": "High",
+          "evidence_artifact": "ECDD file review report"
+        },
+        {
+          "action": "Test outbound cross-border wire transfer messages for inclusion of originator information.",
+          "owner": "Operations / Payments Technology",
+          "priority": "High",
+          "evidence_artifact": "Payment message sample test results",
+          "related_evidence": [
+            "E4"
+          ]
+        },
+        {
+          "action": "Table findings and remediation plan for senior management / Board oversight.",
+          "owner": "MLRO",
+          "priority": "Medium",
+          "evidence_artifact": "Board/Risk Committee paper and minutes",
+          "related_evidence": [
+            "E5"
+          ]
+        }
+      ],
+      "disclaimer": "> **Important Notice — Informational & Workflow Use Only (Not Legal Advice):**  \n> This output is generated for regulatory intelligence and internal compliance workflow assistance only. It does **not** constitute legal, regulatory, or professional advice, does **not** establish a solicitor-client or fiduciary relationship, and does **not** certify compliance with Monetary Authority of Singapore (MAS) requirements or any other law. While source excerpts are grounded in official `mas.gov.sg` publications, all regulatory interpretations, gap assessments, and policy updates must be independently verified and signed off by your designated Money Laundering Reporting Officer (MLRO), Compliance Officer, or qualified legal counsel before any action is taken.",
+      "instrument_type": "enforcement",
+      "binding_status": "ENFORCEMENT_RECORD",
+      "canonical_url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "primary_source_file": "sources/enforcement_2026-12-23_composition-penalties-six-mpis.html",
+      "source_sha256": "ed9b46c68c5dd5436e9f8e5eaffa9016e024591cf0b4d2352acb88c76bd0785f",
+      "source_file_hashes": {
+        "sources/enforcement_2026-12-23_composition-penalties-six-mpis.html": "ed9b46c68c5dd5436e9f8e5eaffa9016e024591cf0b4d2352acb88c76bd0785f"
+      },
+      "retrieved_at_sgt": "2026-12-27T15:18:51+08:00",
+      "disclaimer_compact": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting."
+    },
+    {
+      "memo_id": "MEMO-02",
+      "document_id": "PS-G01",
+      "title": "Guidelines on Licensing for Payment Service Providers [PS-G01] (w.e.f 30 November 2026)",
+      "document_type": "Guidelines",
+      "official_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g01-guidelines-on-licensing-for-payment-service-providers",
+      "document_file_url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g01-guidelines-on-licensing-for-payment-service-providers/guidelines-on-licensing-for-payment-service-providers-psg01-wef-30-november-2026.pdf",
+      "publication_date": null,
+      "last_revised_date": "2026-11-30",
+      "effective_date": "2026-11-30",
+      "effective_date_note": "The MAS landing page title states '(w.e.f 30 November 2026)' and shows 'Last Revised Date: 30 November 2026'; the PDF cover shows 'Last Revised Date: 30 November 2026'.",
+      "applies_to": [
+        "Standard Payment Institution",
+        "Major Payment Institution",
+        "Money-changing Licensee"
+      ],
+      "themes": [
+        "PSA/Payments"
+      ],
+      "source_files": [
+        {
+          "path": "sources/ps-g01_landing.html",
+          "url": "https://www.mas.gov.sg/regulation/guidelines/ps-g01-guidelines-on-licensing-for-payment-service-providers",
+          "format": "html",
+          "role": "original landing page"
+        },
+        {
+          "path": "sources/ps-g01_landing.txt",
+          "url": "https://www.mas.gov.sg/regulation/guidelines/ps-g01-guidelines-on-licensing-for-payment-service-providers",
+          "format": "text",
+          "role": "visible text extracted from landing page"
+        },
+        {
+          "path": "sources/ps-g01_guidelines-on-licensing-for-payment-service-providers-wef-30-november-2026.pdf",
+          "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g01-guidelines-on-licensing-for-payment-service-providers/guidelines-on-licensing-for-payment-service-providers-psg01-wef-30-november-2026.pdf",
+          "format": "pdf",
+          "role": "current guidelines PDF (clean)"
+        },
+        {
+          "path": "sources/ps-g01_amendment-2026.pdf",
+          "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g01-guidelines-on-licensing-for-payment-service-providers/guidelines-on-licensing-for-payment-service-providers-psg01-amendment-2026.pdf",
+          "format": "pdf",
+          "role": "amendment (tracked-changes) PDF linked from the landing page; used only to identify redlines"
+        }
+      ],
+      "evidence": [
+        {
+          "snippet_id": "E1",
+          "verbatim_text": "Guidelines on Licensing for Payment Service Providers [PS-G01] (w.e.f 30 November 2026)",
+          "source_file": "sources/ps-g01_landing.txt",
+          "reference": "Landing page title",
+          "verbatim_quote": "Guidelines on Licensing for Payment Service Providers [PS-G01] (w.e.f 30 November 2026)",
+          "source_locator": "Landing page title"
+        },
+        {
+          "snippet_id": "E2",
+          "verbatim_text": "Last Revised Date: 30 November 2026",
+          "source_file": "sources/ps-g01_landing.txt",
+          "reference": "Landing page date line",
+          "verbatim_quote": "Last Revised Date: 30 November 2026",
+          "source_locator": "Landing page date line"
+        },
+        {
+          "snippet_id": "E3",
+          "verbatim_text": "the entity should be able to cover at least 6 months of the applicant’s operating",
+          "source_file": "sources/ps-g01_guidelines-on-licensing-for-payment-service-providers-wef-30-november-2026.pdf",
+          "reference": "Paragraph 3.1.5 Base Capital (PDF p. 6)",
+          "verbatim_quote": "the entity should be able to cover at least 6 months of the applicant’s operating",
+          "source_locator": "Paragraph 3.1.5 Base Capital (PDF p. 6)"
+        },
+        {
+          "snippet_id": "E4",
+          "verbatim_text": "5.8 Annual Audit Requirements - A licensee must, on an annual basis, appoint an auditor",
+          "source_file": "sources/ps-g01_guidelines-on-licensing-for-payment-service-providers-wef-30-november-2026.pdf",
+          "reference": "Paragraph 5.8 (PDF p. 11)",
+          "verbatim_quote": "5.8 Annual Audit Requirements - A licensee must, on an annual basis, appoint an auditor",
+          "source_locator": "Paragraph 5.8 (PDF p. 11)"
+        },
+        {
+          "snippet_id": "E5",
+          "verbatim_text": "Licensees should refer to the Guidelines on Audit of Payment Service Providers for guidance on the",
+          "source_file": "sources/ps-g01_guidelines-on-licensing-for-payment-service-providers-wef-30-november-2026.pdf",
+          "reference": "Paragraph 5.8 (PDF p. 11)",
+          "verbatim_quote": "Licensees should refer to the Guidelines on Audit of Payment Service Providers for guidance on the",
+          "source_locator": "Paragraph 5.8 (PDF p. 11)"
+        },
+        {
+          "snippet_id": "E6",
+          "verbatim_text": "Applicants should note that the vast majority of applicants that submitted another application within 12 months of withdrawing their previous application were not approved.",
+          "source_file": "sources/ps-g01_guidelines-on-licensing-for-payment-service-providers-wef-30-november-2026.pdf",
+          "reference": "Appendix A5, Rules of Engagement for the Application Review Process (PDF p. 33)",
+          "verbatim_quote": "Applicants should note that the vast majority of applicants that submitted another application within 12 months of withdrawing their previous application were not approved.",
+          "source_locator": "Appendix A5, Rules of Engagement for the Application Review Process (PDF p. 33)"
+        },
+        {
+          "snippet_id": "E7",
+          "verbatim_text": "the entity should be able to cover at least 6 to 12 months of the applicant’s",
+          "verbatim_quote": "the entity should be able to cover at least 6 to 12 months of the applicant’s",
+          "source_file": "sources/ps-g01_amendment-2026.pdf",
+          "reference": "Paragraph 3.1.5 in the tracked-changes amendment PDF (previous wording '6 to 12 months')",
+          "source_locator": "Paragraph 3.1.5 in the tracked-changes amendment PDF (previous wording '6 to 12 months')"
+        }
+      ],
+      "change_summary": {
+        "nature_of_change": "Revised PSA licensing guidelines, effective 30 November 2026. Redlines below were identified by comparing the amendment (tracked-changes) PDF with the clean w.e.f. 30 November 2026 PDF.",
+        "key_obligations_or_findings": [
+          "Paragraph 3.1.5 base-capital rule of thumb now refers to covering at least 6 months of operating expenses.",
+          "Paragraph 5.8 annual audit requirements reworded; licensees are pointed to the Guidelines on Audit of Payment Service Providers (PS-G04).",
+          "Application review guidance: a new application after withdrawal that does not adequately address all concerns and deficiencies identified during the previous review will not be approved; MAS notes most applicants re-applying within 12 months of withdrawal were not approved."
+        ],
+        "who_is_affected": [
+          "SPI",
+          "MPI",
+          "Money-changing Licensee",
+          "Licence applicants and licensees seeking variation of licence"
+        ],
+        "redline_notes": [
+          "Tracked PDF shows previous wording 'Last Revised Date: 8 October 2025' struck through beside '30 November 2026'.",
+          "Tracked PDF shows previous wording 'at least 6 to 12 months of the applicant’s operating expenses'; clean PDF reads 'at least 6 months of the applicant’s operating expenses'.",
+          "Tracked PDF contains a section 'External Audit Attestation for Entities that have Notified MAS Pursuant to the Payment Services (Amendment) Act 2021 (Saving and Transitional Provisions) Regulations 2024' (para 4.1.16) that is absent from the clean PDF.",
+          "Tracked PDF duplicates para 5.8 text referring to Form 4; clean PDF refers readers to the Guidelines on Audit of Payment Service Providers."
+        ]
+      },
+      "board_impact_memo": {
+        "executive_summary": "MAS revised PS-G01, the Guidelines on Licensing for Payment Service Providers, with effect from 30 November 2026. Changes observed include the base-capital rule of thumb (at least 6 months of operating expenses), updated annual audit wording pointing to PS-G04, and firmer guidance on re-applications after withdrawal.",
+        "regulatory_risk": "Primarily relevant to licensing, licence variation (e.g. SPI to MPI) and capital planning. Misalignment in capital monitoring or audit arrangements could affect licensing/variation assessments.",
+        "operational_impact": "Finance should confirm capital-buffer monitoring is calibrated to the revised rule of thumb; Compliance should align annual audit planning with PS-G04; any planned licence variation should consider the revised application guidance.",
+        "recommended_board_oversight_actions": [
+          "Ask management to confirm base-capital monitoring and buffers against the revised PS-G01 guidance.",
+          "Note the linkage between PS-G01 para 5.8 and PS-G04 audit expectations.",
+          "For any contemplated licence variation, require a readiness assessment before submission."
+        ]
+      },
+      "mlro_action_checklist": [
+        {
+          "action": "Update the regulatory register entry for PS-G01 to the 30 November 2026 revision.",
+          "owner": "Compliance",
+          "priority": "Medium",
+          "evidence_artifact": "Regulatory change register",
+          "related_evidence": [
+            "E1",
+            "E2"
+          ]
+        },
+        {
+          "action": "Review capital monitoring procedures and buffers against paragraph 3.1.5.",
+          "owner": "Finance / CFO",
+          "priority": "Medium",
+          "evidence_artifact": "Capital monitoring procedure and buffer analysis",
+          "related_evidence": [
+            "E3"
+          ]
+        },
+        {
+          "action": "Align annual audit engagement planning with PS-G04 as referenced in paragraph 5.8.",
+          "owner": "Compliance / Internal Audit",
+          "priority": "Medium",
+          "evidence_artifact": "Audit engagement plan",
+          "related_evidence": [
+            "E4",
+            "E5"
+          ]
+        },
+        {
+          "action": "If a licence variation or new application is planned, document how prior MAS concerns have been addressed.",
+          "owner": "CEO / Compliance",
+          "priority": "Low",
+          "evidence_artifact": "Application readiness memo",
+          "related_evidence": [
+            "E6"
+          ]
+        }
+      ],
+      "disclaimer": "> **Important Notice — Informational & Workflow Use Only (Not Legal Advice):**  \n> This output is generated for regulatory intelligence and internal compliance workflow assistance only. It does **not** constitute legal, regulatory, or professional advice, does **not** establish a solicitor-client or fiduciary relationship, and does **not** certify compliance with Monetary Authority of Singapore (MAS) requirements or any other law. While source excerpts are grounded in official `mas.gov.sg` publications, all regulatory interpretations, gap assessments, and policy updates must be independently verified and signed off by your designated Money Laundering Reporting Officer (MLRO), Compliance Officer, or qualified legal counsel before any action is taken.",
+      "instrument_type": "guidelines",
+      "binding_status": "GUIDANCE",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g01-guidelines-on-licensing-for-payment-service-providers",
+      "document_url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g01-guidelines-on-licensing-for-payment-service-providers/guidelines-on-licensing-for-payment-service-providers-psg01-wef-30-november-2026.pdf",
+      "primary_source_file": "sources/ps-g01_guidelines-on-licensing-for-payment-service-providers-wef-30-november-2026.pdf",
+      "source_sha256": "206b86d9765fdb0eb2c30febd7f0d39095318faf3af1dbf3bdc8ba3d16bc4f79",
+      "source_file_hashes": {
+        "sources/ps-g01_landing.html": "0c4273b61e364b7d71e4711ff0eb63fa62c14c1d9ed07bb4e717fbdea2a9ad3e",
+        "sources/ps-g01_guidelines-on-licensing-for-payment-service-providers-wef-30-november-2026.pdf": "206b86d9765fdb0eb2c30febd7f0d39095318faf3af1dbf3bdc8ba3d16bc4f79",
+        "sources/ps-g01_amendment-2026.pdf": "aa09985534faaec6c97f7947ec9cc87acfe6bf81486e0fd353ea82587c7e084c"
+      },
+      "retrieved_at_sgt": "2026-12-27T15:18:54+08:00",
+      "disclaimer_compact": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting."
+    },
+    {
+      "memo_id": "MEMO-03",
+      "document_id": "PS-G04",
+      "title": "Guidelines on Audit of Payment Service Providers [PS-G04]",
+      "document_type": "Guidelines",
+      "official_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g04-guidelines-on-audit-of-payment-service-providers",
+      "document_file_url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g04/ps-g04-guidelines-on-audit-of-psp.pdf",
+      "publication_date": "2026-07-16",
+      "last_revised_date": null,
+      "effective_date": null,
+      "effective_date_note": "No single effective date is stated. The landing page states: 'The guidelines will be effective for annual audits with financial year ending 31 December 2026 onwards, i.e for Form 4 submissions due from 30 June 2027 onwards.'",
+      "applies_to": [
+        "Standard Payment Institution",
+        "Major Payment Institution",
+        "Money-changing Licensee"
+      ],
+      "themes": [
+        "PSA/Payments",
+        "AML-CFT",
+        "TRM"
+      ],
+      "source_files": [
+        {
+          "path": "sources/ps-g04_landing.html",
+          "url": "https://www.mas.gov.sg/regulation/guidelines/ps-g04-guidelines-on-audit-of-payment-service-providers",
+          "format": "html",
+          "role": "original landing page"
+        },
+        {
+          "path": "sources/ps-g04_landing.txt",
+          "url": "https://www.mas.gov.sg/regulation/guidelines/ps-g04-guidelines-on-audit-of-payment-service-providers",
+          "format": "text",
+          "role": "visible text extracted from landing page"
+        },
+        {
+          "path": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g04/ps-g04-guidelines-on-audit-of-psp.pdf",
+          "format": "pdf",
+          "role": "guidelines PDF"
+        }
+      ],
+      "evidence": [
+        {
+          "snippet_id": "E1",
+          "verbatim_text": "The guidelines will be effective for annual audits with financial year ending 31 December 2026 onwards, i.e for Form 4 submissions due from 30 June 2027 onwards.",
+          "source_file": "sources/ps-g04_landing.txt",
+          "reference": "Landing page summary",
+          "verbatim_quote": "The guidelines will be effective for annual audits with financial year ending 31 December 2026 onwards, i.e for Form 4 submissions due from 30 June 2027 onwards.",
+          "source_locator": "Landing page summary"
+        },
+        {
+          "snippet_id": "E2",
+          "verbatim_text": "Guideline No : PS-G04",
+          "source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "reference": "PDF p. 3 header block",
+          "verbatim_quote": "Guideline No : PS-G04",
+          "source_locator": "PDF p. 3 header block"
+        },
+        {
+          "snippet_id": "E3",
+          "verbatim_text": "Issue Date : 16 July 2026",
+          "source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "reference": "PDF p. 3 header block",
+          "verbatim_quote": "Issue Date : 16 July 2026",
+          "source_locator": "PDF p. 3 header block"
+        },
+        {
+          "snippet_id": "E4",
+          "verbatim_text": "Annual audits of PSPs should at minimum cover the key risks for payment services, namely – Money Laundering",
+          "source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "reference": "Paragraph 4.2 (PDF p. 7)",
+          "verbatim_quote": "Annual audits of PSPs should at minimum cover the key risks for payment services, namely – Money Laundering",
+          "source_locator": "Paragraph 4.2 (PDF p. 7)"
+        },
+        {
+          "snippet_id": "E5",
+          "verbatim_text": "Safeguarding of relevant monies and customer assets in accordance with the safeguarding",
+          "source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "reference": "Paragraph 4.4(a), Mandatory Annual Audit Areas (PDF p. 8)",
+          "verbatim_quote": "Safeguarding of relevant monies and customer assets in accordance with the safeguarding",
+          "source_locator": "Paragraph 4.4(a), Mandatory Annual Audit Areas (PDF p. 8)"
+        },
+        {
+          "snippet_id": "E6",
+          "verbatim_text": "MAS expects a PSP to notify MAS immediately upon the discovery of any serious",
+          "source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "reference": "Paragraph 2.9 (PDF p. 6)",
+          "verbatim_quote": "MAS expects a PSP to notify MAS immediately upon the discovery of any serious",
+          "source_locator": "Paragraph 2.9 (PDF p. 6)"
+        },
+        {
+          "snippet_id": "E7",
+          "verbatim_text": "are expected to ensure that auditors perform an end-to-end review of the adequacy and operating effectiveness of its risk management systems and controls for the following key risk areas, one year after the commencement of its operations",
+          "source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "reference": "Paragraph 5.1 (PDF p. 8)",
+          "verbatim_quote": "are expected to ensure that auditors perform an end-to-end review of the adequacy and operating effectiveness of its risk management systems and controls for the following key risk areas, one year after the commencement of its operations",
+          "source_locator": "Paragraph 5.1 (PDF p. 8)"
+        },
+        {
+          "snippet_id": "E8",
+          "verbatim_text": "service(s), one year after the commencement of its new payment service(s).",
+          "verbatim_quote": "service(s), one year after the commencement of its new payment service(s).",
+          "source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+          "reference": "Paragraph 5.2 (PDF p. 8)",
+          "source_locator": "Paragraph 5.2 (PDF p. 8)"
+        }
+      ],
+      "change_summary": {
+        "nature_of_change": "New guidelines (Issue Date 16 July 2026) setting out MAS expectations on annual audits of PSPs, including Form 4 submissions, baseline and mandatory coverage areas, and end-to-end reviews for new licensees and newly licensed payment services.",
+        "key_obligations_or_findings": [
+          "Annual audits should at minimum cover ML/TF risks, loss of customer monies, and technology risks (para 4.2).",
+          "Mandatory annual audit areas include safeguarding of relevant monies and customer assets, accuracy of PSN04 figures, base capital compliance, exempted products under PSN01, and remediation of prior findings (para 4.4).",
+          "PSP expected to notify MAS immediately upon discovery of any serious breach or systemic and severe gap in risk management systems and controls (para 2.9).",
+          "Newly licensed PSPs and licensees with newly licensed payment services: end-to-end review of ML/TF risk and Technology Risk controls one year after commencement (paras 5.1-5.2).",
+          "Applies to annual audits with financial year ending 31 December 2026 onwards (Form 4 submissions due from 30 June 2027 onwards)."
+        ],
+        "who_is_affected": [
+          "SPI",
+          "MPI",
+          "Money-changing Licensee",
+          "Newly licensed PSPs"
+        ]
+      },
+      "board_impact_memo": {
+        "executive_summary": "MAS issued PS-G04 on 16 July 2026, setting expectations for annual audits of payment service providers. It applies to annual audits for financial years ending 31 December 2026 onwards, with Form 4 submissions due from 30 June 2027 onwards. It defines minimum and mandatory audit coverage (ML/TF, safeguarding/loss of customer monies, technology risk, PSN04 accuracy, base capital) and end-to-end reviews for new licensees.",
+        "regulatory_risk": "Audit findings reported in Form 4 feed MAS' assessment of the licensee's control framework (para 2.7). Failure to notify MAS immediately of serious breaches is stated to attract supervisory action (para 2.9).",
+        "operational_impact": "Need to appoint a single suitably qualified external auditor in advance (para 2.2), prepare information for auditors (section 3), and ensure mandatory areas are in audit scope for FY2026.",
+        "recommended_board_oversight_actions": [
+          "Confirm external auditor appointment and scope for the FY2026 annual audit covers PS-G04 mandatory areas.",
+          "Review the serious-breach escalation and MAS notification procedure.",
+          "Receive the management letter and remediation tracker for prior audit/inspection findings."
+        ]
+      },
+      "mlro_action_checklist": [
+        {
+          "action": "Map FY2026 external audit scope to PS-G04 minimum and mandatory audit areas.",
+          "owner": "Compliance / Finance",
+          "priority": "High",
+          "evidence_artifact": "Audit scope mapping matrix",
+          "related_evidence": [
+            "E4",
+            "E5"
+          ]
+        },
+        {
+          "action": "Confirm safeguarding arrangements and records are audit-ready.",
+          "owner": "Finance / Compliance",
+          "priority": "High",
+          "evidence_artifact": "Safeguarding reconciliation pack",
+          "related_evidence": [
+            "E5"
+          ]
+        },
+        {
+          "action": "Review and document the immediate MAS notification procedure for serious breaches.",
+          "owner": "MLRO",
+          "priority": "Medium",
+          "evidence_artifact": "Escalation procedure",
+          "related_evidence": [
+            "E6"
+          ]
+        },
+        {
+          "action": "If newly licensed or offering newly licensed payment services, plan the end-to-end AML/CFT and Technology Risk review.",
+          "owner": "MLRO / CTO",
+          "priority": "Medium",
+          "evidence_artifact": "Review plan and timeline",
+          "related_evidence": [
+            "E7"
+          ]
+        },
+        {
+          "action": "Prepare auditor information pack (business model, breaches, outstanding findings, EWRA).",
+          "owner": "Compliance",
+          "priority": "Medium",
+          "evidence_artifact": "Auditor information pack"
+        }
+      ],
+      "disclaimer": "> **Important Notice — Informational & Workflow Use Only (Not Legal Advice):**  \n> This output is generated for regulatory intelligence and internal compliance workflow assistance only. It does **not** constitute legal, regulatory, or professional advice, does **not** establish a solicitor-client or fiduciary relationship, and does **not** certify compliance with Monetary Authority of Singapore (MAS) requirements or any other law. While source excerpts are grounded in official `mas.gov.sg` publications, all regulatory interpretations, gap assessments, and policy updates must be independently verified and signed off by your designated Money Laundering Reporting Officer (MLRO), Compliance Officer, or qualified legal counsel before any action is taken.",
+      "instrument_type": "guidelines",
+      "binding_status": "GUIDANCE",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g04-guidelines-on-audit-of-payment-service-providers",
+      "document_url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g04/ps-g04-guidelines-on-audit-of-psp.pdf",
+      "primary_source_file": "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf",
+      "source_sha256": "84f53736a85fe3901b8b1011ed14ae20c3c87abf89ad44fab30fa94a06e2b884",
+      "source_file_hashes": {
+        "sources/ps-g04_landing.html": "9dbf6a88374bdccda7ee04641a9aa71d3b9f962b154688837c10474a2e6851ea",
+        "sources/ps-g04_guidelines-on-audit-of-payment-service-providers.pdf": "84f53736a85fe3901b8b1011ed14ae20c3c87abf89ad44fab30fa94a06e2b884"
+      },
+      "retrieved_at_sgt": "2026-12-27T15:18:58+08:00",
+      "disclaimer_compact": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting."
+    },
+    {
+      "memo_id": "MEMO-04",
+      "document_id": null,
+      "document_id_note": "MAS guidance / information paper; no notice or circular number is shown on the landing page or paper.",
+      "title": "AML/CFT Supervisory Expectations for Digital Payment Token Service Providers",
+      "document_type": "Guidance",
+      "official_url": "https://www.mas.gov.sg/regulation/guidance/amlcft-supervisory-expectations-for-dptsps",
+      "document_file_url": "https://www.mas.gov.sg/-/media/information-paper-on-amlcft-supervisory-expectations-for-dptsps.pdf",
+      "publication_date": "2026-07-13",
+      "last_revised_date": null,
+      "effective_date": null,
+      "effective_date_note": "Not stated in the source.",
+      "applies_to": [
+        "Major Payment Institution",
+        "Standard Payment Institution"
+      ],
+      "themes": [
+        "PSA/Payments",
+        "AML-CFT"
+      ],
+      "source_files": [
+        {
+          "path": "sources/amlcft-dptsps_landing.html",
+          "url": "https://www.mas.gov.sg/regulation/guidance/amlcft-supervisory-expectations-for-dptsps",
+          "format": "html",
+          "role": "original landing page"
+        },
+        {
+          "path": "sources/amlcft-dptsps_landing.txt",
+          "url": "https://www.mas.gov.sg/regulation/guidance/amlcft-supervisory-expectations-for-dptsps",
+          "format": "text",
+          "role": "visible text extracted from landing page"
+        },
+        {
+          "path": "sources/amlcft-dptsps_information-paper.pdf",
+          "url": "https://www.mas.gov.sg/-/media/information-paper-on-amlcft-supervisory-expectations-for-dptsps.pdf",
+          "format": "pdf",
+          "role": "information paper PDF"
+        }
+      ],
+      "evidence": [
+        {
+          "snippet_id": "E1",
+          "verbatim_text": "Published Date: 13 July 2026",
+          "source_file": "sources/amlcft-dptsps_landing.txt",
+          "reference": "Landing page date line",
+          "verbatim_quote": "Published Date: 13 July 2026",
+          "source_locator": "Landing page date line"
+        },
+        {
+          "snippet_id": "E2",
+          "verbatim_text": "DPTSPs should conduct a gap analysis, taking into account the risk profile of the",
+          "source_file": "sources/amlcft-dptsps_information-paper.pdf",
+          "reference": "Introduction (PDF p. 2)",
+          "verbatim_quote": "DPTSPs should conduct a gap analysis, taking into account the risk profile of the",
+          "source_locator": "Introduction (PDF p. 2)"
+        },
+        {
+          "snippet_id": "E3",
+          "verbatim_text": "implemented on a timely basis. The Board and senior management should",
+          "source_file": "sources/amlcft-dptsps_information-paper.pdf",
+          "reference": "Introduction (PDF p. 2)",
+          "verbatim_quote": "implemented on a timely basis. The Board and senior management should",
+          "source_locator": "Introduction (PDF p. 2)"
+        },
+        {
+          "snippet_id": "E4",
+          "verbatim_text": "This information paper supplements existing AML/CFT/CPF requirements and",
+          "source_file": "sources/amlcft-dptsps_information-paper.pdf",
+          "reference": "Introduction (PDF p. 2)",
+          "verbatim_quote": "This information paper supplements existing AML/CFT/CPF requirements and",
+          "source_locator": "Introduction (PDF p. 2)"
+        },
+        {
+          "snippet_id": "E5",
+          "verbatim_text": "DPTSPs should have a formalised approach to identify and assess money",
+          "source_file": "sources/amlcft-dptsps_information-paper.pdf",
+          "reference": "Section 1, Supervisory Expectations (PDF p. 3)",
+          "verbatim_quote": "DPTSPs should have a formalised approach to identify and assess money",
+          "source_locator": "Section 1, Supervisory Expectations (PDF p. 3)"
+        },
+        {
+          "snippet_id": "E6",
+          "verbatim_text": "their P&Ps and shared with staff to raise ML/TF risk awareness across",
+          "source_file": "sources/amlcft-dptsps_information-paper.pdf",
+          "reference": "Conclusion (PDF p. 24)",
+          "verbatim_quote": "their P&Ps and shared with staff to raise ML/TF risk awareness across",
+          "source_locator": "Conclusion (PDF p. 24)"
+        }
+      ],
+      "change_summary": {
+        "nature_of_change": "New MAS information paper (guidance) published 13 July 2026 setting out observations and supervisory expectations for DPTSPs' AML/CFT/CPF controls; supplements existing requirements and is to be read with MAS Notice PSN02 and its Guidelines.",
+        "key_obligations_or_findings": [
+          "Seven areas: assessment of risks arising from new products (including DPTs), enhanced CDD on higher risk customers, value transfer requirements, ongoing monitoring, screening, due diligence on partners and outsourced providers, and training and staff expertise.",
+          "DPTSPs should conduct a gap analysis and implement remediation on a timely basis, with Board and senior management oversight.",
+          "Formalised approach to assess ML/TF risks before offering new products, including new DPTs."
+        ],
+        "who_is_affected": [
+          "DPT service providers licensed as MPI or SPI"
+        ]
+      },
+      "board_impact_memo": {
+        "executive_summary": "On 13 July 2026 MAS published an information paper on AML/CFT supervisory expectations for digital payment token service providers. It sets out observations and expectations across seven control areas and asks DPTSPs to benchmark themselves, perform a gap analysis, and remediate gaps under Board and senior management oversight.",
+        "regulatory_risk": "Guidance rather than a notice, but reflects MAS supervisory expectations; gaps may be relevant in inspections and licence assessments.",
+        "operational_impact": "DPT-licensed MPIs/SPIs should benchmark token-listing risk assessment, ECDD, value transfer (travel rule) processes, ongoing monitoring, screening, partner/outsourcing due diligence and training against the paper.",
+        "recommended_board_oversight_actions": [
+          "Commission a documented gap analysis against the seven areas.",
+          "Require management reporting on remediation progress and root causes.",
+          "Confirm AML/CFT/CPF risk mitigation remains a Board priority for the DPT business."
+        ]
+      },
+      "mlro_action_checklist": [
+        {
+          "action": "Perform and document a gap analysis against the seven areas in the paper.",
+          "owner": "MLRO",
+          "priority": "High",
+          "evidence_artifact": "Gap analysis report",
+          "related_evidence": [
+            "E2"
+          ]
+        },
+        {
+          "action": "Review new-DPT listing risk assessment procedures and documentation of thresholds and approvals.",
+          "owner": "Compliance / Product",
+          "priority": "Medium",
+          "evidence_artifact": "Token listing P&P and assessment records",
+          "related_evidence": [
+            "E5"
+          ]
+        },
+        {
+          "action": "Present gap analysis and remediation plan to Board / senior management.",
+          "owner": "MLRO",
+          "priority": "Medium",
+          "evidence_artifact": "Board paper and minutes",
+          "related_evidence": [
+            "E3"
+          ]
+        },
+        {
+          "action": "Incorporate learnings into P&Ps and staff training.",
+          "owner": "Compliance Training",
+          "priority": "Low",
+          "evidence_artifact": "Updated P&P and training records",
+          "related_evidence": [
+            "E6"
+          ]
+        }
+      ],
+      "disclaimer": "> **Important Notice — Informational & Workflow Use Only (Not Legal Advice):**  \n> This output is generated for regulatory intelligence and internal compliance workflow assistance only. It does **not** constitute legal, regulatory, or professional advice, does **not** establish a solicitor-client or fiduciary relationship, and does **not** certify compliance with Monetary Authority of Singapore (MAS) requirements or any other law. While source excerpts are grounded in official `mas.gov.sg` publications, all regulatory interpretations, gap assessments, and policy updates must be independently verified and signed off by your designated Money Laundering Reporting Officer (MLRO), Compliance Officer, or qualified legal counsel before any action is taken.",
+      "instrument_type": "guidance",
+      "binding_status": "GUIDANCE",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidance/amlcft-supervisory-expectations-for-dptsps",
+      "document_url": "https://www.mas.gov.sg/-/media/information-paper-on-amlcft-supervisory-expectations-for-dptsps.pdf",
+      "primary_source_file": "sources/amlcft-dptsps_information-paper.pdf",
+      "source_sha256": "7a9708eef06a141b273cf808f7f33c80564593498c6e646e0913628252e87b54",
+      "source_file_hashes": {
+        "sources/amlcft-dptsps_landing.html": "55553d4f33cc2ce2e29e49b7e7c09916c31301c8627dd53f670275d4f794bd60",
+        "sources/amlcft-dptsps_information-paper.pdf": "7a9708eef06a141b273cf808f7f33c80564593498c6e646e0913628252e87b54"
+      },
+      "retrieved_at_sgt": "2026-12-27T15:19:01+08:00",
+      "disclaimer_compact": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting."
+    },
+    {
+      "memo_id": "MEMO-05",
+      "document_id": "P012-2026",
+      "title": "Consultation Paper on Proposed Amendments to Notices on Technology Risk Management",
+      "document_type": "Consultations",
+      "official_url": "https://www.mas.gov.sg/publications/consultations/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management",
+      "document_file_url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management.pdf",
+      "publication_date": "2026-06-10",
+      "last_revised_date": null,
+      "effective_date": null,
+      "effective_date_note": "Not yet in force: consultation on proposed amendments. Paragraph 2.22 proposes that the revised Notice take effect 12 months after the finalised Notice is published. Consultation closing date shown on the landing page: 31 July 2026 (Closed).",
+      "applies_to": [
+        "Holders of a payment services licence that carry on a business of providing digital payment token service (FSM-N13)",
+        "Operators and settlement institutions of designated payment systems (FSM-N13)",
+        "Other FIs subject to the listed TRM Notices"
+      ],
+      "themes": [
+        "TRM",
+        "PSA/Payments"
+      ],
+      "source_files": [
+        {
+          "path": "sources/consultation-p012-2026-trm_landing.html",
+          "url": "https://www.mas.gov.sg/publications/consultations/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management",
+          "format": "html",
+          "role": "original landing page"
+        },
+        {
+          "path": "sources/consultation-p012-2026-trm_landing.txt",
+          "url": "https://www.mas.gov.sg/publications/consultations/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management",
+          "format": "text",
+          "role": "visible text extracted from landing page"
+        },
+        {
+          "path": "sources/consultation-p012-2026-trm_paper.pdf",
+          "url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management.pdf",
+          "format": "pdf",
+          "role": "consultation paper PDF"
+        }
+      ],
+      "evidence": [
+        {
+          "snippet_id": "E1",
+          "verbatim_text": "Consultation Number: P012-2026",
+          "source_file": "sources/consultation-p012-2026-trm_landing.txt",
+          "reference": "Landing page consultation details",
+          "verbatim_quote": "Consultation Number: P012-2026",
+          "source_locator": "Landing page consultation details"
+        },
+        {
+          "snippet_id": "E2",
+          "verbatim_text": "Management (FSM-N03, FSM-N05, FSM-N07, FSM-N09, FSM-N11, FSM-N13, FSM-N17, FSM-N19,",
+          "source_file": "sources/consultation-p012-2026-trm_paper.pdf",
+          "reference": "Paragraph 1.1 Preface (PDF p. 3)",
+          "verbatim_quote": "Management (FSM-N03, FSM-N05, FSM-N07, FSM-N09, FSM-N11, FSM-N13, FSM-N17, FSM-N19,",
+          "source_locator": "Paragraph 1.1 Preface (PDF p. 3)"
+        },
+        {
+          "snippet_id": "E3",
+          "verbatim_text": "Notice to operators and settlement institutions of designated payment systems and holders of payment",
+          "source_file": "sources/consultation-p012-2026-trm_paper.pdf",
+          "reference": "Annex - draft FSM-N13 heading",
+          "verbatim_quote": "Notice to operators and settlement institutions of designated payment systems and holders of payment",
+          "source_locator": "Annex - draft FSM-N13 heading"
+        },
+        {
+          "snippet_id": "E4",
+          "verbatim_text": "MAS proposes that FIs maintain a comprehensive and up-to-date inventory of all of their IT assets,",
+          "source_file": "sources/consultation-p012-2026-trm_paper.pdf",
+          "reference": "Paragraph 2.4 (PDF p. 4)",
+          "verbatim_quote": "MAS proposes that FIs maintain a comprehensive and up-to-date inventory of all of their IT assets,",
+          "source_locator": "Paragraph 2.4 (PDF p. 4)"
+        },
+        {
+          "snippet_id": "E5",
+          "verbatim_text": "MAS proposes that FIs must maintain an immutable or offline backup of data that are crucial for",
+          "source_file": "sources/consultation-p012-2026-trm_paper.pdf",
+          "reference": "Paragraph 2.17 (PDF p. 6)",
+          "verbatim_quote": "MAS proposes that FIs must maintain an immutable or offline backup of data that are crucial for",
+          "source_locator": "Paragraph 2.17 (PDF p. 6)"
+        },
+        {
+          "snippet_id": "E6",
+          "verbatim_text": "MAS proposes that FIs establish an incident management framework and process, with clearly defined",
+          "source_file": "sources/consultation-p012-2026-trm_paper.pdf",
+          "reference": "Paragraph 2.19 (PDF p. 7)",
+          "verbatim_quote": "MAS proposes that FIs establish an incident management framework and process, with clearly defined",
+          "source_locator": "Paragraph 2.19 (PDF p. 7)"
+        },
+        {
+          "snippet_id": "E7",
+          "verbatim_text": "MAS proposes that the requirements set out in the revised Notice shall take effect 12 months after",
+          "source_file": "sources/consultation-p012-2026-trm_paper.pdf",
+          "reference": "Paragraph 2.22 (PDF p. 7)",
+          "verbatim_quote": "MAS proposes that the requirements set out in the revised Notice shall take effect 12 months after",
+          "source_locator": "Paragraph 2.22 (PDF p. 7)"
+        }
+      ],
+      "change_summary": {
+        "nature_of_change": "Consultation paper (published 10 June 2026; closed 31 July 2026) proposing amendments to MAS Notices on Technology Risk Management, including FSM-N13 which applies to DPT service licensees and designated payment system operators/settlement institutions. Proposals are not final requirements.",
+        "key_obligations_or_findings": [
+          "Proposed areas: IT asset management, IT risk assessment and monitoring, capacity planning and management, change management controls, continuous system and security monitoring, immutable and offline data backup, incident management (para 1.2).",
+          "Proposed comprehensive and up-to-date IT asset inventory (para 2.4).",
+          "Proposed immutable or offline backup of crucial data (para 2.17).",
+          "Proposed incident management framework including evidence preservation, communication and prompt senior management notification (para 2.19).",
+          "Proposed effective date: 12 months after the finalised Notice is published (para 2.22)."
+        ],
+        "who_is_affected": [
+          "DPT (MPI/SPI providing digital payment token service, under FSM-N13)",
+          "Designated payment system operators and settlement institutions",
+          "Other FIs under the listed TRM notices"
+        ]
+      },
+      "board_impact_memo": {
+        "executive_summary": "MAS consulted (P012-2026, 10 June 2026) on proposed amendments to its Notices on Technology Risk Management, including FSM-N13 for DPT service licensees. Proposed enhancements cover IT asset inventory, IT risk assessment and register, capacity, change management, continuous monitoring, immutable/offline backups, incident management and unscheduled downtime computation. The revised Notice is proposed to take effect 12 months after the finalised Notice is published.",
+        "regulatory_risk": "Proposals only; final requirements and timing depend on MAS' response. DPT-licensed institutions should monitor for the finalised Notice.",
+        "operational_impact": "Potential uplift to IT asset inventory, risk register/KRIs, backup architecture (immutable/offline), and incident management procedures.",
+        "recommended_board_oversight_actions": [
+          "Ask technology risk management to perform a preliminary readiness assessment against the proposed areas.",
+          "Monitor MAS for publication of the finalised Notice and response to feedback.",
+          "Consider budget for backup immutability and monitoring capabilities if gaps exist."
+        ]
+      },
+      "mlro_action_checklist": [
+        {
+          "action": "Confirm whether the institution is in scope of FSM-N13 (DPT service licensee).",
+          "owner": "Compliance / CTO",
+          "priority": "Medium",
+          "evidence_artifact": "Applicability assessment",
+          "related_evidence": [
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "action": "Perform preliminary gap assessment of IT asset inventory against para 2.4.",
+          "owner": "CTO / IT",
+          "priority": "Medium",
+          "evidence_artifact": "IT asset inventory review",
+          "related_evidence": [
+            "E4"
+          ]
+        },
+        {
+          "action": "Assess backup arrangements for immutability/offline capability.",
+          "owner": "CTO / IT",
+          "priority": "Medium",
+          "evidence_artifact": "Backup architecture assessment",
+          "related_evidence": [
+            "E5"
+          ]
+        },
+        {
+          "action": "Review incident management framework for evidence preservation and senior management notification.",
+          "owner": "CTO / Risk",
+          "priority": "Low",
+          "evidence_artifact": "Incident management procedure",
+          "related_evidence": [
+            "E6"
+          ]
+        },
+        {
+          "action": "Add watch item for finalised TRM Notice and effective date.",
+          "owner": "Compliance",
+          "priority": "Low",
+          "evidence_artifact": "Regulatory change register",
+          "related_evidence": [
+            "E7"
+          ]
+        }
+      ],
+      "disclaimer": "> **Important Notice — Informational & Workflow Use Only (Not Legal Advice):**  \n> This output is generated for regulatory intelligence and internal compliance workflow assistance only. It does **not** constitute legal, regulatory, or professional advice, does **not** establish a solicitor-client or fiduciary relationship, and does **not** certify compliance with Monetary Authority of Singapore (MAS) requirements or any other law. While source excerpts are grounded in official `mas.gov.sg` publications, all regulatory interpretations, gap assessments, and policy updates must be independently verified and signed off by your designated Money Laundering Reporting Officer (MLRO), Compliance Officer, or qualified legal counsel before any action is taken.",
+      "instrument_type": "consultation",
+      "binding_status": "NON_BINDING_CONSULTATION",
+      "canonical_url": "https://www.mas.gov.sg/publications/consultations/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management",
+      "document_url": "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management.pdf",
+      "primary_source_file": "sources/consultation-p012-2026-trm_paper.pdf",
+      "source_sha256": "43a65b572e3c580853c256508f7df977a8a3084880b80ed05da642bcd75a9404",
+      "source_file_hashes": {
+        "sources/consultation-p012-2026-trm_landing.html": "1fed31eb9e067de4aa2543e8c0bf21dd5980062a73b2877cd960b7d79fd27d29",
+        "sources/consultation-p012-2026-trm_paper.pdf": "43a65b572e3c580853c256508f7df977a8a3084880b80ed05da642bcd75a9404"
+      },
+      "retrieved_at_sgt": "2026-12-27T15:19:04+08:00",
+      "disclaimer_compact": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting."
+    }
+  ],
+  "disclaimer_compact": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting.",
+  "disclaimer_full": "> **Important Notice — Informational & Workflow Use Only (Not Legal Advice):**  \n> This output is generated for regulatory intelligence and internal compliance workflow assistance only. It does **not** constitute legal, regulatory, or professional advice, does **not** establish a solicitor-client or fiduciary relationship, and does **not** certify compliance with Monetary Authority of Singapore (MAS) requirements or any other law. While source excerpts are grounded in official `mas.gov.sg` publications, all regulatory interpretations, gap assessments, and policy updates must be independently verified and signed off by your designated Money Laundering Reporting Officer (MLRO), Compliance Officer, or qualified legal counsel before any action is taken."
+}
