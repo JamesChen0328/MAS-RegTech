@@ -16,15 +16,14 @@ This repository publishes a static export to GitHub Pages. There is no applicati
 
 ## Public site
 
-https://jameschen0328.github.io/mas-regtech/
+https://jameschen0328.github.io/MAS-RegTech/
 
-GitHub Pages project URLs use the repository name and are case-sensitive. For `https://jameschen0328.github.io/mas-regtech/` the repository must be named `mas-regtech`.
+GitHub Pages project URLs use the repository name and are case-sensitive. The deploy workflow reads the Pages base path from `actions/configure-pages` so assets and links match that URL.
 
 To publish:
 
-1. Rename the repository to `mas-regtech` if GitHub currently shows `MAS-RegTech`.
-2. Open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. Re-run the **Deploy GitHub Pages** workflow, or push to `main`.
+1. Open **Settings → Pages** and set **Source** to **GitHub Actions**.
+2. Re-run the **Deploy GitHub Pages** workflow, or push to `main`.
 
 ## Run locally
 
