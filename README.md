@@ -18,7 +18,13 @@ This repository publishes a static export to GitHub Pages. There is no applicati
 
 https://jameschen0328.github.io/mas-regtech/
 
-GitHub Pages project URLs use the repository name. The repository must be named `mas-regtech` for that address. In **Settings → Pages**, set **Source** to **GitHub Actions**.
+GitHub Pages project URLs use the repository name and are case-sensitive. For `https://jameschen0328.github.io/mas-regtech/` the repository must be named `mas-regtech`.
+
+To publish:
+
+1. Rename the repository to `mas-regtech` if GitHub currently shows `MAS-RegTech`.
+2. Open **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Re-run the **Deploy GitHub Pages** workflow, or push to `main`.
 
 ## Run locally
 
