@@ -8,7 +8,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="wrap footer-grid">
         <div>
-          <Wordmark />
+          <Wordmark tone="light" />
           <p className="footer-lead">
             Regulatory intelligence for MAS-licensed payment institutions and the Singapore compliance practices that
             support them.

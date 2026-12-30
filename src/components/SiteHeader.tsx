@@ -66,6 +66,7 @@ export function SiteHeader() {
       <a className="skip-link" href="#main">
         Skip to content
       </a>
+      <div className="masthead-rule" aria-hidden="true" />
       <div className="site-header-bar">
         <Wordmark />
         <button

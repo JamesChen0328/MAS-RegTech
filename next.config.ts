@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
   basePath,
   images: { unoptimized: true },
   poweredByHeader: false,
+  agentRules: false,
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
   },

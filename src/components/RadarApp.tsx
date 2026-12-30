@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { AnimatedNumber } from "@/components/AnimatedNumber";
 import { Badge, Hash, MasLink, Toast, val } from "@/components/ui";
 import { CAT_NAMES, type PollFile, type PollRecord } from "@/lib/types";
 
@@ -55,19 +56,27 @@ export function RadarApp({ poll }: { poll: PollFile }) {
     <>
       <div className="kpis">
         <div className="kpi">
-          <div className="n">{poll.poll_metadata.record_count}</div>
+          <div className="n">
+            <AnimatedNumber value={poll.poll_metadata.record_count} />
+          </div>
           <div className="l">Verified mas.gov.sg records</div>
         </div>
         <div className="kpi">
-          <div className="n">{poll.poll_metadata.records_by_document_type.Notices}</div>
+          <div className="n">
+            <AnimatedNumber value={poll.poll_metadata.records_by_document_type.Notices} />
+          </div>
           <div className="l">Notices · BINDING</div>
         </div>
         <div className="kpi">
-          <div className="n">{poll.poll_metadata.records_by_document_type.Consultations}</div>
+          <div className="n">
+            <AnimatedNumber value={poll.poll_metadata.records_by_document_type.Consultations} />
+          </div>
           <div className="l">Consultations · NON_BINDING_CONSULTATION</div>
         </div>
         <div className="kpi">
-          <div className="n">{poll.poll_metadata.records_by_document_type["Enforcement Actions"]}</div>
+          <div className="n">
+            <AnimatedNumber value={poll.poll_metadata.records_by_document_type["Enforcement Actions"]} />
+          </div>
           <div className="l">Enforcement Actions</div>
         </div>
       </div>

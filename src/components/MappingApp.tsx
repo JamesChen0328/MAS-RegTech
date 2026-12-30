@@ -236,6 +236,32 @@ export function MappingApp({ mapping, memosFile }: { mapping: MappingFile; memos
               </p>
               <p>{r.gap_rationale}</p>
               <p className="small">{r.recommended_policy_update}</p>
+              {(r.evidence_snippet_ids || []).map((id) => {
+                const x = evidenceIndex[`${r.mas_memo_id}/${id}`];
+                if (!x) {
+                  return (
+                    <div className="small" key={id}>
+                      {r.mas_memo_id}/{id}
+                    </div>
+                  );
+                }
+                return (
+                  <div className="ev" key={id}>
+                    <blockquote>“{x.e.verbatim_text}”</blockquote>
+                    <div className="small">
+                      <strong>
+                        {r.mas_memo_id}/{id}
+                      </strong>{" "}
+                      · {x.e.reference} · <MasLink href={sourceUrl(x.m, x.e.source_file)}>official source</MasLink>
+                    </div>
+                  </div>
+                );
+              })}
+              <div className="small">
+                {r.audit_log?.sign_off_status || "—"} · Reviewer: {r.audit_log?.mlro_reviewer || "unassigned"} · Signed
+                off: {r.audit_log?.signed_off_at || "—"} · Trail:{" "}
+                <span className="mono">{r.audit_log?.audit_trail_id || "—"}</span>
+              </div>
               <MasLink href={r.canonical_url}>official mas.gov.sg source</MasLink>
             </article>
           );

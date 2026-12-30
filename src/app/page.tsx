@@ -1,15 +1,23 @@
 import Link from "next/link";
+import { AnimatedNumber } from "@/components/AnimatedNumber";
 import { FullDisclaimer } from "@/components/FullDisclaimer";
+import { Reveal } from "@/components/Reveal";
+import { Badge, MasLink } from "@/components/ui";
 import { formatSnapshotSgt } from "@/lib/format";
+import { latestDatedRecords, snapshotDayLabel } from "@/lib/latest";
 import { loadDemoData } from "@/lib/load-data";
+import { CAT_NAMES } from "@/lib/types";
 
 export default async function HomePage() {
   const { poll, memosFile, mapping } = await loadDemoData();
   const snippetCount = memosFile.memos.reduce((n, memo) => n + memo.evidence.length, 0);
+  const latest = latestDatedRecords(poll.records, 6);
+  const snapshotLabel = snapshotDayLabel(poll.poll_metadata.generated_at);
 
   return (
-    <main id="main">
+    <main id="main" className="page-enter">
       <section className="hero">
+        <div className="hero-wash" aria-hidden="true" />
         <div className="wrap hero-grid">
           <div>
             <p className="eyebrow">Payment Services Act · MPI / SPI compliance intelligence</p>
@@ -34,19 +42,27 @@ export default async function HomePage() {
             <p className="mono snapshot-stamp">{poll.poll_metadata.generated_at}</p>
             <dl>
               <div>
-                <dt>{poll.poll_metadata.record_count}</dt>
+                <dt>
+                  <AnimatedNumber value={poll.poll_metadata.record_count} />
+                </dt>
                 <dd>mas.gov.sg records</dd>
               </div>
               <div>
-                <dt>{memosFile.memos.length}</dt>
+                <dt>
+                  <AnimatedNumber value={memosFile.memos.length} />
+                </dt>
                 <dd>2026 impact memos</dd>
               </div>
               <div>
-                <dt>{snippetCount}</dt>
+                <dt>
+                  <AnimatedNumber value={snippetCount} />
+                </dt>
                 <dd>verbatim MAS snippets</dd>
               </div>
               <div>
-                <dt>{mapping.mappings.length}</dt>
+                <dt>
+                  <AnimatedNumber value={mapping.mappings.length} />
+                </dt>
                 <dd>SYNTHETIC DEMO POLICY rows</dd>
               </div>
             </dl>
@@ -54,16 +70,95 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section notice-section">
         <div className="wrap">
           <FullDisclaimer />
         </div>
       </section>
 
+      <section className="section" id="latest">
+        <div className="wrap">
+          <Reveal>
+            <div className="section-head">
+              <div>
+                <p className="eyebrow">Snapshot feed</p>
+                <h2>Latest MAS updates (snapshot {snapshotLabel})</h2>
+              </div>
+              <Link className="text-link" href="/radar">
+                View all {poll.poll_metadata.record_count} records
+              </Link>
+            </div>
+            <p className="section-copy">
+              Dated items from the verified mas.gov.sg snapshot, ordered by publication, revision, or issue date. This
+              static demonstration does not refresh.
+            </p>
+          </Reveal>
+          <div className="article-grid">
+            {latest.map((record, index) => (
+              <Reveal key={`${record.canonical_url}-${record.retrieved_at_sgt}`} delay={index * 60}>
+                <article className="article-card">
+                  <div className="article-meta">
+                    <span className="cat">{CAT_NAMES[record.category] || record.category}</span>
+                    <Badge status={record.binding_status} />
+                    <time dateTime={record.date || undefined}>{record.date}</time>
+                  </div>
+                  <h3>
+                    <MasLink href={record.canonical_url || record.url}>{record.title}</MasLink>
+                  </h3>
+                  {record.summary ? <p>{record.summary}</p> : null}
+                  <p className="article-foot">
+                    {record.document_id ? <span className="mono">{record.document_id}</span> : <span>Official source</span>}
+                    <span>{record.date_label || "Date"}</span>
+                  </p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-alt" id="memos-preview">
+        <div className="wrap">
+          <Reveal>
+            <div className="section-head">
+              <div>
+                <p className="eyebrow">Impact memos</p>
+                <h2>Board material grounded in verbatim MAS excerpts.</h2>
+              </div>
+              <Link className="text-link" href="/memos">
+                Open Impact Memos
+              </Link>
+            </div>
+          </Reveal>
+          <div className="memo-preview-grid">
+            {memosFile.memos.map((memo, index) => (
+              <Reveal key={memo.memo_id} delay={index * 50}>
+                <article className="article-card memo-preview">
+                  <div className="article-meta">
+                    <span className="mono">{memo.memo_id}</span>
+                    <Badge status={memo.binding_status} />
+                    <span className="cat">{memo.document_type}</span>
+                  </div>
+                  <h3>
+                    <Link href="/memos">{memo.title}</Link>
+                  </h3>
+                  <p className="article-foot">
+                    <span>{memo.publication_date || memo.last_revised_date || "See memo"}</span>
+                    <span>{memo.evidence.length} verbatim snippets</span>
+                  </p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section" id="how-it-works">
         <div className="wrap">
-          <p className="eyebrow">How it works</p>
-          <h2>A review workflow built around official sources and human sign-off.</h2>
+          <Reveal>
+            <p className="eyebrow">How it works</p>
+            <h2>A review workflow built around official sources and human sign-off.</h2>
+          </Reveal>
           <ol className="steps">
             <li>
               <span>01</span>
@@ -91,10 +186,13 @@ export default async function HomePage() {
 
       <section className="section section-alt" id="capabilities">
         <div className="wrap">
-          <p className="eyebrow">Product capabilities</p>
-          <h2>Three working views for regulatory review.</h2>
+          <Reveal>
+            <p className="eyebrow">Product capabilities</p>
+            <h2>Three working views for regulatory review.</h2>
+          </Reveal>
           <div className="capability-grid">
             <article>
+              <p className="cap-kicker">01 · Radar</p>
               <h3>MAS Radar</h3>
               <p>
                 Search and filter {poll.poll_metadata.record_count} verified records by category and binding status, sort by
@@ -103,6 +201,7 @@ export default async function HomePage() {
               <Link href="/radar">Open MAS Radar</Link>
             </article>
             <article>
+              <p className="cap-kicker">02 · Memos</p>
               <h3>Impact Memos</h3>
               <p>
                 Review {memosFile.memos.length} 2026 PSA, AML/CFT, and TRM memos with board summaries, action checklists,
@@ -111,6 +210,7 @@ export default async function HomePage() {
               <Link href="/memos">Open Impact Memos</Link>
             </article>
             <article>
+              <p className="cap-kicker">03 · Mapping</p>
               <h3>Policy-Mapping</h3>
               <p>
                 Inspect a {mapping.mappings.length}-row matrix labelled SYNTHETIC DEMO POLICY, filter by gap status, and
@@ -124,14 +224,14 @@ export default async function HomePage() {
 
       <section className="section" id="methodology">
         <div className="wrap split">
-          <div>
+          <Reveal>
             <p className="eyebrow">Trust and methodology</p>
             <h2>Evidence stays attached to the official MAS source.</h2>
             <p>
               The product is a regulatory intelligence and internal workflow aid. It does not provide legal advice, and it
               does not replace review by an MLRO, Compliance Officer, or qualified counsel.
             </p>
-          </div>
+          </Reveal>
           <ul className="method-list">
             <li>Canonical links resolve to official mas.gov.sg publications.</li>
             <li>Consultation papers carry a distinct NON_BINDING_CONSULTATION badge.</li>
@@ -143,10 +243,10 @@ export default async function HomePage() {
 
       <section className="section section-alt" id="privacy">
         <div className="wrap split">
-          <div>
+          <Reveal>
             <p className="eyebrow">Data and privacy</p>
             <h2>Public regulatory texts, labelled synthetic policy samples, and no stored beta submissions.</h2>
-          </div>
+          </Reveal>
           <ul className="method-list">
             <li>The radar and memos use public mas.gov.sg publications only.</li>
             <li>The policy matrix is fictional sample material and is labelled SYNTHETIC DEMO POLICY.</li>

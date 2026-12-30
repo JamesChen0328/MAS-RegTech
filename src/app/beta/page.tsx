@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import { BetaForm } from "@/components/BetaForm";
 import { FullDisclaimer } from "@/components/FullDisclaimer";
 
+export const metadata: Metadata = {
+  title: "Request 14-Day Beta Pilot",
+  description:
+    "Unpaid design-partner beta for MPI / SPI MLROs and boutique Singapore compliance consultancies. S$0 fees, zero invoicing, zero commercial obligation.",
+};
+
 export default function BetaPage() {
   return (
-    <main id="main" className="app-main">
+    <main id="main" className="app-main page-enter">
       <div className="wrap beta-layout">
         <section>
           <p className="eyebrow">Unpaid design-partner beta</p>
