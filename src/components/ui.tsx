@@ -1,6 +1,5 @@
 "use client";
 
-import { SIGN_OFF_MARKDOWN } from "@/lib/copy";
 import { isMasUrl } from "@/lib/mas-url";
 
 export function MasLink({ href, children }: { href?: string | null; children: React.ReactNode }) {
@@ -43,7 +42,22 @@ export function SignOffBlock() {
       <div className="small" style={{ marginBottom: 6 }}>
         Human Sign-Off Block (§3.4, verbatim)
       </div>
-      <pre>{SIGN_OFF_MARKDOWN}</pre>
+      <h3 className="signoff-title">Compliance Officer / MLRO Review &amp; Sign-Off</h3>
+      <ul className="signoff-list">
+        <li>
+          <strong>Reviewer Name &amp; Title:</strong> ___________________________
+        </li>
+        <li>
+          <strong>Review Decision:</strong> [ ] Approved for Policy Update &nbsp;[ ] Revisions Required &nbsp;[ ]
+          Rejected / Not Applicable
+        </li>
+        <li>
+          <strong>Verification Notes:</strong> ___________________________
+        </li>
+        <li>
+          <strong>Sign-Off Date (SGT / UTC+8):</strong> ___________________________
+        </li>
+      </ul>
     </div>
   );
 }

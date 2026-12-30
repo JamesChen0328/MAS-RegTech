@@ -261,7 +261,7 @@ export default async function HomePage() {
           <div>
             <p className="eyebrow">Unpaid design-partner beta</p>
             <h2>Evaluate the workflow with an MPI / SPI compliance team or a Singapore consultancy.</h2>
-            <p>S$0 fees, zero invoicing, and zero commercial obligation. The verified pilot window is 14–30 days.</p>
+            <p>S$0 fees, zero invoicing, and zero commercial obligation. Request a 14-day beta pilot.</p>
           </div>
           <Link className="btn" href="/beta">
             Request 14-Day Beta Pilot

@@ -8,17 +8,17 @@ import { loadDemoData } from "@/lib/load-data";
 import "./globals.css";
 
 const sans = localFont({
-  src: "../fonts/SourceSans3-Variable.ttf",
+  src: "../fonts/SourceSans3-Latin.woff2",
   display: "swap",
   variable: "--font-sans",
-  weight: "200 900",
+  weight: "400 700",
 });
 
 const serif = localFont({
-  src: "../fonts/SourceSerif4-Variable.ttf",
+  src: "../fonts/SourceSerif4-Latin.woff2",
   display: "swap",
   variable: "--font-serif",
-  weight: "200 900",
+  weight: "400 700",
 });
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
@@ -65,6 +65,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
   return (
     <html lang="en" className={`${sans.variable} ${serif.variable}`}>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js')",
+          }}
+        />
+        <noscript>
+          <style>{`.reveal{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
+      </head>
       <body>
         <SiteHeader />
         <LatestTicker records={latest} snapshotLabel={snapshotLabel} />
