@@ -1310,6 +1310,7 @@ tr:last-child td { border-bottom: 0; }
   .ticker-viewport { overflow-x: auto; mask-image: none; }
   .ticker-track { width: auto; flex-wrap: nowrap; animation: none; }
   .ticker-list-duplicate { display: none; }
+  .btn::after { display: none !important; }
 }
 
 @media print {
