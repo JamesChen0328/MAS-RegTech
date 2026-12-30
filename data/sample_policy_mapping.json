@@ -1,0 +1,439 @@
+{
+  "dataset": "sample_policy_mapping",
+  "synthetic_demo_policy": true,
+  "synthetic_policy_label": "SYNTHETIC DEMO DATA - the internal MPI policy checklist below is fictional and created for this PoC only; it does not represent any real institution's policies.",
+  "disclaimer": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting.",
+  "synthetic_internal_policy_checklist": [
+    {
+      "policy_id": "SYN-AML-CDD",
+      "policy_name": "AML/CFT Customer Due Diligence & Enhanced CDD Policy (SYNTHETIC)",
+      "clause_ref": "SYN-AML-CDD §4.2 Customer identification and beneficial ownership",
+      "current_control_text": "Onboarding collects customer name, identification number and contact number; beneficial ownership is recorded for corporate customers where provided.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-AML-CDD",
+      "policy_name": "AML/CFT Customer Due Diligence & Enhanced CDD Policy (SYNTHETIC)",
+      "clause_ref": "SYN-AML-CDD §4.5 Screening",
+      "current_control_text": "Customers are screened against sanctions and ML/TF lists at onboarding and during periodic reviews.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-AML-CDD",
+      "policy_name": "AML/CFT Customer Due Diligence & Enhanced CDD Policy (SYNTHETIC)",
+      "clause_ref": "SYN-AML-CDD §5.1 Enhanced CDD",
+      "current_control_text": "Enhanced due diligence is performed for customers rated high risk; source of funds is requested where available.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-AML-TM",
+      "policy_name": "Transaction Monitoring & STR Filing Procedure (SYNTHETIC)",
+      "clause_ref": "SYN-AML-TM §3.4 Ongoing monitoring and STR escalation",
+      "current_control_text": "Transactions are reviewed against rule-based alerts; suspicious matters are escalated to the MLRO for STR assessment.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-DPT-VT",
+      "policy_name": "DPT / Value Transfer / Travel Rule Procedure (SYNTHETIC)",
+      "clause_ref": "SYN-DPT-VT §2.3 Cross-border transfer information",
+      "current_control_text": "Cross-border transfers include beneficiary details; originator information is included where the payment channel supports it.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-DPT-VT",
+      "policy_name": "DPT / Value Transfer / Travel Rule Procedure (SYNTHETIC)",
+      "clause_ref": "SYN-DPT-VT §1.2 New token listing approval",
+      "current_control_text": "New DPTs are approved by the product committee based on business demand and liquidity.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-TRM-AI",
+      "policy_name": "TRM Access Control & Incident Management Standard (SYNTHETIC)",
+      "clause_ref": "SYN-TRM-AI §6 Incident management and MAS notification",
+      "current_control_text": "IT incidents are logged and escalated to IT management; MAS notification is assessed by Compliance after incident closure.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-TRM-AI",
+      "policy_name": "TRM Access Control & Incident Management Standard (SYNTHETIC)",
+      "clause_ref": "SYN-TRM-AI §8 Backup and recovery",
+      "current_control_text": "Production data is backed up daily to a secondary storage volume.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-SAFE",
+      "policy_name": "Safeguarding of Customer Monies Policy (SYNTHETIC)",
+      "clause_ref": "SYN-SAFE §2 Safeguarding arrangements and reconciliation",
+      "current_control_text": "Relevant customer monies are held with a safeguarding institution and reconciled monthly.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-GOV-AUD",
+      "policy_name": "Regulatory Audit & Licensing Governance Procedure (SYNTHETIC)",
+      "clause_ref": "SYN-GOV-AUD §4 Annual statutory audit and Form 4 submission",
+      "current_control_text": "An external auditor is appointed annually to audit financial statements; the audit report is submitted to MAS.",
+      "synthetic_demo_policy": true
+    },
+    {
+      "policy_id": "SYN-GOV-AUD",
+      "policy_name": "Regulatory Audit & Licensing Governance Procedure (SYNTHETIC)",
+      "clause_ref": "SYN-GOV-AUD §2 Capital monitoring",
+      "current_control_text": "Base capital is monitored quarterly against the minimum requirement.",
+      "synthetic_demo_policy": true
+    }
+  ],
+  "mappings": [
+    {
+      "mapping_id": "MAP-01",
+      "synthetic_policy_id": "SYN-AML-CDD",
+      "synthetic_clause_ref": "SYN-AML-CDD §4.2 Customer identification and beneficial ownership",
+      "mas_memo_id": "MEMO-01",
+      "mas_document_id": null,
+      "mas_reference": "Enforcement publication 23 Dec 2026, paras 2 and 3(a)-(c)",
+      "evidence_snippet_ids": [
+        "E2"
+      ],
+      "gap_status": "GAP_IDENTIFIED",
+      "gap_rationale": "Synthetic clause does not require residential/registered address information, identification of the natural person acting for the customer, or an inquiry on beneficial owners - breach types cited by MAS.",
+      "recommended_policy_update": "Require collection of customer address information, identification of any natural person appointed to act on behalf of the customer, and an inquiry on whether any beneficial owner exists, with records retained.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0001",
+        "evidence_notes": "Awaiting MLRO review of CDD file-testing results."
+      },
+      "binding_status": "ENFORCEMENT_RECORD",
+      "instrument_type": "enforcement",
+      "canonical_url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "source_sha256": "ed9b46c68c5dd5436e9f8e5eaffa9016e024591cf0b4d2352acb88c76bd0785f",
+      "retrieved_at_sgt": "2026-12-27T15:18:51+08:00"
+    },
+    {
+      "mapping_id": "MAP-02",
+      "synthetic_policy_id": "SYN-AML-CDD",
+      "synthetic_clause_ref": "SYN-AML-CDD §4.5 Screening",
+      "mas_memo_id": "MEMO-01",
+      "mas_document_id": null,
+      "mas_reference": "Enforcement publication 23 Dec 2026, para 3(d)",
+      "evidence_snippet_ids": [
+        "E3"
+      ],
+      "gap_status": "PARTIAL_ALIGNMENT",
+      "gap_rationale": "Synthetic clause screens customers but does not explicitly cover relevant parties of customers at establishment of business relations.",
+      "recommended_policy_update": "Extend screening to relevant parties of customers against relevant ML/TF information sources when establishing business relations.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0002",
+        "evidence_notes": "Screening configuration evidence to be attached."
+      },
+      "binding_status": "ENFORCEMENT_RECORD",
+      "instrument_type": "enforcement",
+      "canonical_url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "source_sha256": "ed9b46c68c5dd5436e9f8e5eaffa9016e024591cf0b4d2352acb88c76bd0785f",
+      "retrieved_at_sgt": "2026-12-27T15:18:51+08:00"
+    },
+    {
+      "mapping_id": "MAP-03",
+      "synthetic_policy_id": "SYN-AML-CDD",
+      "synthetic_clause_ref": "SYN-AML-CDD §5.1 Enhanced CDD",
+      "mas_memo_id": "MEMO-01",
+      "mas_document_id": null,
+      "mas_reference": "Enforcement publication 23 Dec 2026, paras 4(b)-(c), 5(b), 7(b)",
+      "evidence_snippet_ids": [
+        "E2"
+      ],
+      "gap_status": "GAP_IDENTIFIED",
+      "gap_rationale": "Synthetic clause requests source of funds only where available and does not address source of wealth or PEP beneficial owners.",
+      "recommended_policy_update": "Require ECDD for higher-risk customers, including establishing SOW and SOF by appropriate and reasonable means, including for beneficial owners who are PEPs or PEP family members.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0003",
+        "evidence_notes": "ECDD sample review pending."
+      },
+      "binding_status": "ENFORCEMENT_RECORD",
+      "instrument_type": "enforcement",
+      "canonical_url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "source_sha256": "ed9b46c68c5dd5436e9f8e5eaffa9016e024591cf0b4d2352acb88c76bd0785f",
+      "retrieved_at_sgt": "2026-12-27T15:18:51+08:00"
+    },
+    {
+      "mapping_id": "MAP-04",
+      "synthetic_policy_id": "SYN-DPT-VT",
+      "synthetic_clause_ref": "SYN-DPT-VT §2.3 Cross-border transfer information",
+      "mas_memo_id": "MEMO-01",
+      "mas_document_id": null,
+      "mas_reference": "Enforcement publication 23 Dec 2026, paras 3(e), 9",
+      "evidence_snippet_ids": [
+        "E4"
+      ],
+      "gap_status": "GAP_IDENTIFIED",
+      "gap_rationale": "Synthetic clause makes originator information conditional on channel support; MAS cited failures to include wire transfer originator information.",
+      "recommended_policy_update": "Mandate inclusion of wire transfer originator information in the message or payment instructions for all cross-border wire transfers where the institution is the ordering institution.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0004",
+        "evidence_notes": "Payment message testing to be scheduled."
+      },
+      "binding_status": "ENFORCEMENT_RECORD",
+      "instrument_type": "enforcement",
+      "canonical_url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "source_sha256": "ed9b46c68c5dd5436e9f8e5eaffa9016e024591cf0b4d2352acb88c76bd0785f",
+      "retrieved_at_sgt": "2026-12-27T15:18:51+08:00"
+    },
+    {
+      "mapping_id": "MAP-05",
+      "synthetic_policy_id": "SYN-GOV-AUD",
+      "synthetic_clause_ref": "SYN-GOV-AUD §2 Capital monitoring",
+      "mas_memo_id": "MEMO-02",
+      "mas_document_id": "PS-G01",
+      "mas_reference": "PS-G01 para 3.1.5",
+      "evidence_snippet_ids": [
+        "E3"
+      ],
+      "gap_status": "REVIEW_REQUIRED",
+      "gap_rationale": "Quarterly monitoring exists; buffer sizing against the revised rule of thumb (at least 6 months of operating expenses) is not documented.",
+      "recommended_policy_update": "Document capital buffer methodology referencing PS-G01 para 3.1.5 and record monitoring outcomes.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0005",
+        "evidence_notes": "Finance input required."
+      },
+      "binding_status": "GUIDANCE",
+      "instrument_type": "guidelines",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g01-guidelines-on-licensing-for-payment-service-providers",
+      "source_sha256": "206b86d9765fdb0eb2c30febd7f0d39095318faf3af1dbf3bdc8ba3d16bc4f79",
+      "retrieved_at_sgt": "2026-12-27T15:18:54+08:00"
+    },
+    {
+      "mapping_id": "MAP-06",
+      "synthetic_policy_id": "SYN-GOV-AUD",
+      "synthetic_clause_ref": "SYN-GOV-AUD §4 Annual statutory audit and Form 4 submission",
+      "mas_memo_id": "MEMO-02",
+      "mas_document_id": "PS-G01",
+      "mas_reference": "PS-G01 para 5.8",
+      "evidence_snippet_ids": [
+        "E4",
+        "E5"
+      ],
+      "gap_status": "PARTIAL_ALIGNMENT",
+      "gap_rationale": "Synthetic clause covers audited financial statements only; PS-G01 para 5.8 refers to audit reports comprising audited financial statements, independent assurance report and audit findings, and points to the Guidelines on Audit of Payment Service Providers.",
+      "recommended_policy_update": "Expand clause to cover all Form 4 components and cross-refer PS-G04.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0006",
+        "evidence_notes": "Cross-reference to MAP-07."
+      },
+      "binding_status": "GUIDANCE",
+      "instrument_type": "guidelines",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g01-guidelines-on-licensing-for-payment-service-providers",
+      "source_sha256": "206b86d9765fdb0eb2c30febd7f0d39095318faf3af1dbf3bdc8ba3d16bc4f79",
+      "retrieved_at_sgt": "2026-12-27T15:18:54+08:00"
+    },
+    {
+      "mapping_id": "MAP-07",
+      "synthetic_policy_id": "SYN-GOV-AUD",
+      "synthetic_clause_ref": "SYN-GOV-AUD §4 Annual statutory audit and Form 4 submission",
+      "mas_memo_id": "MEMO-03",
+      "mas_document_id": "PS-G04",
+      "mas_reference": "PS-G04 paras 4.2 and 4.4; landing page applicability",
+      "evidence_snippet_ids": [
+        "E1",
+        "E4"
+      ],
+      "gap_status": "GAP_IDENTIFIED",
+      "gap_rationale": "Synthetic clause does not define minimum audit coverage (ML/TF risks, loss of customer monies, technology risks) for FY ending 31 December 2026 onwards.",
+      "recommended_policy_update": "Specify minimum and mandatory annual audit coverage areas and timeline for Form 4 submissions due from 30 June 2027 onwards.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0007",
+        "evidence_notes": "Audit scope mapping to be prepared."
+      },
+      "binding_status": "GUIDANCE",
+      "instrument_type": "guidelines",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g04-guidelines-on-audit-of-payment-service-providers",
+      "source_sha256": "84f53736a85fe3901b8b1011ed14ae20c3c87abf89ad44fab30fa94a06e2b884",
+      "retrieved_at_sgt": "2026-12-27T15:18:58+08:00"
+    },
+    {
+      "mapping_id": "MAP-08",
+      "synthetic_policy_id": "SYN-SAFE",
+      "synthetic_clause_ref": "SYN-SAFE §2 Safeguarding arrangements and reconciliation",
+      "mas_memo_id": "MEMO-03",
+      "mas_document_id": "PS-G04",
+      "mas_reference": "PS-G04 para 4.4(a)",
+      "evidence_snippet_ids": [
+        "E5"
+      ],
+      "gap_status": "REVIEW_REQUIRED",
+      "gap_rationale": "Safeguarding and monthly reconciliation exist; readiness for mandatory annual audit of safeguarding should be confirmed.",
+      "recommended_policy_update": "Add requirement to retain safeguarding evidence suitable for annual external audit and track remediation of safeguarding findings.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0008",
+        "evidence_notes": "Safeguarding reconciliation pack requested."
+      },
+      "binding_status": "GUIDANCE",
+      "instrument_type": "guidelines",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g04-guidelines-on-audit-of-payment-service-providers",
+      "source_sha256": "84f53736a85fe3901b8b1011ed14ae20c3c87abf89ad44fab30fa94a06e2b884",
+      "retrieved_at_sgt": "2026-12-27T15:18:58+08:00"
+    },
+    {
+      "mapping_id": "MAP-09",
+      "synthetic_policy_id": "SYN-TRM-AI",
+      "synthetic_clause_ref": "SYN-TRM-AI §6 Incident management and MAS notification",
+      "mas_memo_id": "MEMO-03",
+      "mas_document_id": "PS-G04",
+      "mas_reference": "PS-G04 para 2.9",
+      "evidence_snippet_ids": [
+        "E6"
+      ],
+      "gap_status": "GAP_IDENTIFIED",
+      "gap_rationale": "Synthetic clause assesses MAS notification after incident closure; PS-G04 states MAS expects immediate notification upon discovery of serious breaches or systemic and severe gaps.",
+      "recommended_policy_update": "Require immediate assessment and notification to MAS upon discovery of serious breaches or systemic and severe gaps in risk management systems and controls.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0009",
+        "evidence_notes": "Escalation procedure revision drafted."
+      },
+      "binding_status": "GUIDANCE",
+      "instrument_type": "guidelines",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidelines/ps-g04-guidelines-on-audit-of-payment-service-providers",
+      "source_sha256": "84f53736a85fe3901b8b1011ed14ae20c3c87abf89ad44fab30fa94a06e2b884",
+      "retrieved_at_sgt": "2026-12-27T15:18:58+08:00"
+    },
+    {
+      "mapping_id": "MAP-10",
+      "synthetic_policy_id": "SYN-AML-TM",
+      "synthetic_clause_ref": "SYN-AML-TM §3.4 Ongoing monitoring and STR escalation",
+      "mas_memo_id": "MEMO-04",
+      "mas_document_id": null,
+      "mas_reference": "Information paper Introduction (gap analysis; Board oversight)",
+      "evidence_snippet_ids": [
+        "E2",
+        "E3"
+      ],
+      "gap_status": "REVIEW_REQUIRED",
+      "gap_rationale": "Applies to DPT service providers; a DPT-licensed MPI/SPI should benchmark ongoing monitoring and document a gap analysis with Board oversight.",
+      "recommended_policy_update": "For DPT business lines, document a gap analysis against the information paper's ongoing monitoring expectations and report to the Board.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0010",
+        "evidence_notes": "Applicability depends on whether the institution provides DPT services."
+      },
+      "binding_status": "GUIDANCE",
+      "instrument_type": "guidance",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidance/amlcft-supervisory-expectations-for-dptsps",
+      "source_sha256": "7a9708eef06a141b273cf808f7f33c80564593498c6e646e0913628252e87b54",
+      "retrieved_at_sgt": "2026-12-27T15:19:01+08:00"
+    },
+    {
+      "mapping_id": "MAP-11",
+      "synthetic_policy_id": "SYN-DPT-VT",
+      "synthetic_clause_ref": "SYN-DPT-VT §1.2 New token listing approval",
+      "mas_memo_id": "MEMO-04",
+      "mas_document_id": null,
+      "mas_reference": "Information paper Section 1 Supervisory Expectations",
+      "evidence_snippet_ids": [
+        "E5"
+      ],
+      "gap_status": "GAP_IDENTIFIED",
+      "gap_rationale": "Synthetic clause bases listing approval on business demand and liquidity, without a formalised ML/TF risk assessment.",
+      "recommended_policy_update": "Require a formalised ML/TF risk assessment before offering or listing new DPTs, with documented compliance sign-off and senior management approval.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0011",
+        "evidence_notes": "Token listing P&P review pending."
+      },
+      "binding_status": "GUIDANCE",
+      "instrument_type": "guidance",
+      "canonical_url": "https://www.mas.gov.sg/regulation/guidance/amlcft-supervisory-expectations-for-dptsps",
+      "source_sha256": "7a9708eef06a141b273cf808f7f33c80564593498c6e646e0913628252e87b54",
+      "retrieved_at_sgt": "2026-12-27T15:19:01+08:00"
+    },
+    {
+      "mapping_id": "MAP-12",
+      "synthetic_policy_id": "SYN-TRM-AI",
+      "synthetic_clause_ref": "SYN-TRM-AI §8 Backup and recovery",
+      "mas_memo_id": "MEMO-05",
+      "mas_document_id": "P012-2026",
+      "mas_reference": "Consultation P012-2026 para 2.17 (proposal)",
+      "evidence_snippet_ids": [
+        "E5",
+        "E7"
+      ],
+      "gap_status": "REVIEW_REQUIRED",
+      "gap_rationale": "Proposal only; daily secondary-volume backups may not be immutable or offline.",
+      "recommended_policy_update": "Assess backup immutability/offline capability and prepare for possible final requirements (proposed to take effect 12 months after the finalised Notice is published).",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0012",
+        "evidence_notes": "Monitor MAS for finalised Notice."
+      },
+      "binding_status": "NON_BINDING_CONSULTATION",
+      "instrument_type": "consultation",
+      "canonical_url": "https://www.mas.gov.sg/publications/consultations/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management",
+      "source_sha256": "43a65b572e3c580853c256508f7df977a8a3084880b80ed05da642bcd75a9404",
+      "retrieved_at_sgt": "2026-12-27T15:19:04+08:00"
+    },
+    {
+      "mapping_id": "MAP-13",
+      "synthetic_policy_id": "SYN-TRM-AI",
+      "synthetic_clause_ref": "SYN-TRM-AI §6 Incident management and MAS notification",
+      "mas_memo_id": "MEMO-05",
+      "mas_document_id": "P012-2026",
+      "mas_reference": "Consultation P012-2026 para 2.19 (proposal)",
+      "evidence_snippet_ids": [
+        "E6"
+      ],
+      "gap_status": "REVIEW_REQUIRED",
+      "gap_rationale": "Proposal only; synthetic clause does not mention evidence preservation or prompt senior management notification.",
+      "recommended_policy_update": "Consider adding evidence preservation and prompt senior management notification to the incident management framework, subject to final MAS requirements.",
+      "audit_log": {
+        "mlro_reviewer": null,
+        "sign_off_status": "PENDING_MLRO_REVIEW",
+        "signed_off_at": null,
+        "audit_trail_id": "AUD-2026-0013",
+        "evidence_notes": "Monitor MAS for finalised Notice."
+      },
+      "binding_status": "NON_BINDING_CONSULTATION",
+      "instrument_type": "consultation",
+      "canonical_url": "https://www.mas.gov.sg/publications/consultations/2026/consultation-paper-on-proposed-amendments-to-notices-on-technology-risk-management",
+      "source_sha256": "43a65b572e3c580853c256508f7df977a8a3084880b80ed05da642bcd75a9404",
+      "retrieved_at_sgt": "2026-12-27T15:19:04+08:00"
+    }
+  ],
+  "disclaimer_compact": "Informational regulatory workflow output only — not legal advice. Human MLRO / Compliance Officer verification and sign-off required before acting.",
+  "disclaimer_full": "> **Important Notice — Informational & Workflow Use Only (Not Legal Advice):**  \n> This output is generated for regulatory intelligence and internal compliance workflow assistance only. It does **not** constitute legal, regulatory, or professional advice, does **not** establish a solicitor-client or fiduciary relationship, and does **not** certify compliance with Monetary Authority of Singapore (MAS) requirements or any other law. While source excerpts are grounded in official `mas.gov.sg` publications, all regulatory interpretations, gap assessments, and policy updates must be independently verified and signed off by your designated Money Laundering Reporting Officer (MLRO), Compliance Officer, or qualified legal counsel before any action is taken.",
+  "sign_off_block": {
+    "markdown": "## Compliance Officer / MLRO Review & Sign-Off\n- **Reviewer Name & Title:** ___________________________\n- **Review Decision:** [ ] Approved for Policy Update  [ ] Revisions Required  [ ] Rejected / Not Applicable\n- **Verification Notes:** ___________________________\n- **Sign-Off Date (SGT / UTC+8):** ___________________________",
+    "heading": "## Compliance Officer / MLRO Review & Sign-Off",
+    "reviewer_name_and_title": "___________________________",
+    "review_decision": "[ ] Approved for Policy Update  [ ] Revisions Required  [ ] Rejected / Not Applicable",
+    "verification_notes": "___________________________",
+    "sign_off_date_sgt": "___________________________"
+  }
+}
