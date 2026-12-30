@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { FullDisclaimer } from "@/components/FullDisclaimer";
 import { Badge, Hash, MasLink, SignOffBlock, Toast, val } from "@/components/ui";
+import { documentTone } from "@/lib/palette";
 import type { Memo, MemosFile } from "@/lib/types";
 
 function renderUnknown(value: unknown): React.ReactNode {
@@ -61,7 +62,7 @@ export function MemosApp({ memosFile }: { memosFile: MemosFile }) {
             <span className="mono">{m.memo_id}</span>
             <span className="mtitle">{m.title}</span>
             <Badge status={m.binding_status} />
-            <span className="cat">{m.document_type}</span>
+            <span className={`cat tone-${documentTone(m.document_type)}`}>{m.document_type}</span>
           </summary>
           <div className="body">
             <FullDisclaimer />

@@ -217,6 +217,7 @@ export function MappingApp({ mapping, memosFile }: { mapping: MappingFile; memos
         </table>
       </div>
       <div className="mobile-cards">
+        {filteredMaps.length === 0 ? <p className="empty-state">No rows match the current filters.</p> : null}
         {filteredMaps.map((r) => {
           const c = checklist[r.synthetic_clause_ref];
           return (

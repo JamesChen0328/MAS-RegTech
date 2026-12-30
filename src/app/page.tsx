@@ -2,7 +2,8 @@ import Link from "next/link";
 import { AnimatedNumber } from "@/components/AnimatedNumber";
 import { FullDisclaimer } from "@/components/FullDisclaimer";
 import { Reveal } from "@/components/Reveal";
-import { SnapshotCharts } from "@/components/SnapshotCharts";
+import { HeroPreview } from "@/components/HeroPreview";
+import { LazyCharts } from "@/components/LazyCharts";
 import { Badge, MasLink } from "@/components/ui";
 import { categorySlices, monthlyPublicationCounts } from "@/lib/charts";
 import { formatSnapshotSgt } from "@/lib/format";
@@ -29,11 +30,14 @@ export default async function HomePage() {
           <div>
             <p className="eyebrow">Payment Services Act · MPI / SPI compliance intelligence</p>
             <div className="gold-rule" aria-hidden="true" />
-            <h1>Citation-grounded MAS monitoring for licensed payment institutions and the practices that advise them.</h1>
+            <h1>
+              Citation-grounded <span className="hero-accent">MAS monitoring</span>.
+            </h1>
             <p className="hero-copy">
-              MAS RegTech &amp; Policy-Mapping helps Major Payment Institutions, Standard Payment Institutions, and
-              boutique Singapore compliance consultancies separate binding Notices from non-binding consultations, inspect
-              official mas.gov.sg sources, and prepare board material that remains subject to human MLRO sign-off.
+              For licensed payment institutions and the practices that advise them. MAS RegTech &amp; Policy-Mapping helps
+              Major Payment Institutions, Standard Payment Institutions, and boutique Singapore compliance consultancies
+              separate binding Notices from non-binding consultations, inspect official mas.gov.sg sources, and prepare
+              board material that remains subject to human MLRO sign-off.
             </p>
             <div className="hero-actions">
               <Link className="btn" href="/radar">
@@ -44,37 +48,40 @@ export default async function HomePage() {
               </Link>
             </div>
           </div>
-          <aside className="hero-panel glass-card" aria-label="Verified snapshot figures">
-            <p className="eyebrow">Verified snapshot</p>
-            <p className="snapshot-date">{formatSnapshotSgt(poll.poll_metadata.generated_at)}</p>
-            <p className="mono snapshot-stamp">{poll.poll_metadata.generated_at}</p>
-            <dl>
-              <div className="stat-tile">
-                <dt>
-                  <AnimatedNumber value={poll.poll_metadata.record_count} />
-                </dt>
-                <dd>mas.gov.sg records</dd>
-              </div>
-              <div className="stat-tile">
-                <dt>
-                  <AnimatedNumber value={memosFile.memos.length} />
-                </dt>
-                <dd>2026 impact memos</dd>
-              </div>
-              <div className="stat-tile">
-                <dt>
-                  <AnimatedNumber value={snippetCount} />
-                </dt>
-                <dd>verbatim MAS snippets</dd>
-              </div>
-              <div className="stat-tile">
-                <dt>
-                  <AnimatedNumber value={mapping.mappings.length} />
-                </dt>
-                <dd>SYNTHETIC DEMO POLICY rows</dd>
-              </div>
-            </dl>
-          </aside>
+          <div className="hero-side">
+            <HeroPreview records={latest} categories={categories} />
+            <aside className="hero-panel glass-card" aria-label="Verified snapshot figures">
+              <p className="eyebrow">Verified snapshot</p>
+              <p className="snapshot-date">{formatSnapshotSgt(poll.poll_metadata.generated_at)}</p>
+              <p className="mono snapshot-stamp">{poll.poll_metadata.generated_at}</p>
+              <dl>
+                <div className="stat-tile">
+                  <dt>
+                    <AnimatedNumber value={poll.poll_metadata.record_count} />
+                  </dt>
+                  <dd>mas.gov.sg records</dd>
+                </div>
+                <div className="stat-tile">
+                  <dt>
+                    <AnimatedNumber value={memosFile.memos.length} />
+                  </dt>
+                  <dd>2026 impact memos</dd>
+                </div>
+                <div className="stat-tile">
+                  <dt>
+                    <AnimatedNumber value={snippetCount} />
+                  </dt>
+                  <dd>verbatim MAS snippets</dd>
+                </div>
+                <div className="stat-tile">
+                  <dt>
+                    <AnimatedNumber value={mapping.mappings.length} />
+                  </dt>
+                  <dd>SYNTHETIC DEMO POLICY rows</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
         </div>
       </section>
 
@@ -94,7 +101,7 @@ export default async function HomePage() {
               {snapshotLabel} snapshot. This static demonstration does not refresh.
             </p>
           </Reveal>
-          <SnapshotCharts categories={categories} months={months} total={poll.poll_metadata.record_count} />
+          <LazyCharts categories={categories} months={months} total={poll.poll_metadata.record_count} />
         </div>
       </section>
 
@@ -209,21 +216,37 @@ export default async function HomePage() {
           </Reveal>
           <ol className="steps">
             <li>
+              <svg className="step-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="6" y="5" width="20" height="22" rx="3" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                <path d="M11 12h10M11 16h10M11 20h6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+              </svg>
               <span>01</span>
               <h3>Collect official publications</h3>
               <p>Records are drawn from mas.gov.sg and retained with canonical URLs, SHA-256 hashes, and SGT retrieval timestamps.</p>
             </li>
             <li>
+              <svg className="step-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                <path d="M16 10v6l4 2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+              </svg>
               <span>02</span>
               <h3>Classify binding status</h3>
               <p>Each item is tagged BINDING, GUIDANCE, NON_BINDING_CONSULTATION, or ENFORCEMENT_RECORD so consultations are never presented as active obligations.</p>
             </li>
             <li>
+              <svg className="step-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M8 22V10l8-4 8 4v12l-8 4-8-4z" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                <path d="M16 6v20" stroke="currentColor" strokeWidth="1.8" />
+              </svg>
               <span>03</span>
               <h3>Cite verbatim text</h3>
               <p>Impact memos keep MAS source excerpts visually separate from analytical commentary, with locators a reviewer can check.</p>
             </li>
             <li>
+              <svg className="step-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M8 17l5 5 11-12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                <rect x="5" y="5" width="22" height="22" rx="4" fill="none" stroke="currentColor" strokeWidth="1.8" />
+              </svg>
               <span>04</span>
               <h3>Hold for MLRO review</h3>
               <p>Policy-mapping rows remain pending human review and close with the Compliance Officer / MLRO sign-off block.</p>
@@ -267,6 +290,27 @@ export default async function HomePage() {
               <Link href="/mapping">Open Policy-Mapping</Link>
             </article>
           </div>
+        </div>
+      </section>
+
+      <section className="trust-band" id="trust">
+        <div className="wrap trust-grid">
+          <article>
+            <h2>Official mas.gov.sg pages</h2>
+            <p>Radar and memo sources are official mas.gov.sg publications, retained with canonical URLs.</p>
+          </article>
+          <article>
+            <h2>SHA-256 hashed snapshots</h2>
+            <p>Each record keeps source and canonical content hashes, plus an SGT retrieval timestamp.</p>
+          </article>
+          <article>
+            <h2>Human MLRO sign-off</h2>
+            <p>Mapping rows remain PENDING_MLRO_REVIEW until a Compliance Officer or MLRO signs off.</p>
+          </article>
+          <article>
+            <h2>No client data retained</h2>
+            <p>The unpaid beta form prepares a summary in the browser and does not store submissions on a server.</p>
+          </article>
         </div>
       </section>
 

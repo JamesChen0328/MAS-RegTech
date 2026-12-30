@@ -15,8 +15,11 @@ export function SiteFooter() {
           </p>
         </div>
         <div>
-          <h2>Product</h2>
+          <h2>Sitemap</h2>
           <ul>
+            <li>
+              <Link href="/">Overview</Link>
+            </li>
             <li>
               <Link href="/radar">MAS Radar</Link>
             </li>

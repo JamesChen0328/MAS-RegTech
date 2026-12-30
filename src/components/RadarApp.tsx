@@ -172,6 +172,9 @@ export function RadarApp({ poll }: { poll: PollFile }) {
         </table>
       </div>
       <div className="mobile-cards">
+        {filteredRecords.length === 0 ? (
+          <p className="empty-state">No records match the current filters.</p>
+        ) : null}
         {filteredRecords.map((r) => (
           <article className="mcard" key={`m-${r.canonical_url}-${r.retrieved_at_sgt}`}>
             <div className="mcard-meta">
