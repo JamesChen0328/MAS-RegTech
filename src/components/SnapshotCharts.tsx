@@ -7,10 +7,10 @@ type Point = { label: string; value: number };
 
 const TONE_COLOR: Record<string, string> = {
   emerald: "#1fbf8a",
-  sapphire: "#4d8dff",
+  sapphire: "#8cbcff",
   gold: "#e0b84d",
   amethyst: "#b48cff",
-  ruby: "#e25b6a",
+  ruby: "#ff9aa6",
 };
 
 export function SnapshotCharts({

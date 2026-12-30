@@ -31,7 +31,10 @@ export function HeroPreview({
       {lead ? (
         <article className="stack-card glass-card stack-lead">
           <div className="article-meta">
-            <span className={`cat tone-${categoryTone(lead.category)}`}>{CAT_NAMES[lead.category] || lead.category}</span>
+            <span className={`cat tone-${categoryTone(lead.category)}`}>
+              {CAT_NAMES[lead.category] || lead.category}
+              {lead.binding_status === "NON_BINDING_CONSULTATION" || lead.category === "consultations" ? " · Non-binding" : ""}
+            </span>
             <time dateTime={lead.date || undefined}>{lead.date}</time>
           </div>
           <h2>{lead.title}</h2>
@@ -41,7 +44,10 @@ export function HeroPreview({
       <div className="stack-mini">
         {rest.slice(0, 2).map((record) => (
           <article className="stack-card glass-card" key={`${record.canonical_url}-${record.retrieved_at_sgt}`}>
-            <span className={`cat tone-${categoryTone(record.category)}`}>{CAT_NAMES[record.category] || record.category}</span>
+            <span className={`cat tone-${categoryTone(record.category)}`}>
+              {CAT_NAMES[record.category] || record.category}
+              {record.binding_status === "NON_BINDING_CONSULTATION" || record.category === "consultations" ? " · Non-binding" : ""}
+            </span>
             <p>{record.title}</p>
           </article>
         ))}
