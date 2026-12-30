@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { categoryTone } from "@/lib/palette";
 import { CAT_NAMES, type PollRecord } from "@/lib/types";
 
 function tickerCategory(record: PollRecord): string {
@@ -23,7 +24,7 @@ function TickerItems({
       {records.map((record) => (
         <li key={`${duplicate ? "dup-" : ""}${record.canonical_url}-${record.retrieved_at_sgt}`}>
           <a
-            className="ticker-item"
+            className={`ticker-item tone-${categoryTone(record.category)}`}
             href={record.canonical_url || record.url}
             target="_blank"
             rel="noopener noreferrer"

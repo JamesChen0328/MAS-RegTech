@@ -13,13 +13,18 @@ export default async function RadarPage() {
   const { poll } = await loadDemoData();
   return (
     <main id="main" className="app-main page-enter">
+      <header className="product-hero">
+        <div className="wrap app-wrap">
+          <p className="eyebrow">Product</p>
+          <div className="gold-rule" aria-hidden="true" />
+          <h1>MAS Radar</h1>
+          <p className="lede">
+            Verified snapshot of official mas.gov.sg Notices, Circulars, Guidelines, Consultations, Guidance, and
+            Enforcement Actions for payment-services review.
+          </p>
+        </div>
+      </header>
       <div className="wrap app-wrap">
-        <p className="eyebrow">Product</p>
-        <h1>MAS Radar</h1>
-        <p className="lede">
-          Verified snapshot of official mas.gov.sg Notices, Circulars, Guidelines, Consultations, Guidance, and Enforcement
-          Actions for payment-services review.
-        </p>
         <FullDisclaimer />
         <RadarApp poll={poll} />
       </div>

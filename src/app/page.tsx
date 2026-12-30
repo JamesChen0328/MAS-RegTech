@@ -2,25 +2,33 @@ import Link from "next/link";
 import { AnimatedNumber } from "@/components/AnimatedNumber";
 import { FullDisclaimer } from "@/components/FullDisclaimer";
 import { Reveal } from "@/components/Reveal";
+import { SnapshotCharts } from "@/components/SnapshotCharts";
 import { Badge, MasLink } from "@/components/ui";
+import { categorySlices, monthlyPublicationCounts } from "@/lib/charts";
 import { formatSnapshotSgt } from "@/lib/format";
 import { latestDatedRecords, snapshotDayLabel } from "@/lib/latest";
 import { loadDemoData } from "@/lib/load-data";
+import { categoryTone, documentTone } from "@/lib/palette";
 import { CAT_NAMES } from "@/lib/types";
 
 export default async function HomePage() {
   const { poll, memosFile, mapping } = await loadDemoData();
   const snippetCount = memosFile.memos.reduce((n, memo) => n + memo.evidence.length, 0);
   const latest = latestDatedRecords(poll.records, 6);
+  const [lead, ...rest] = latest;
   const snapshotLabel = snapshotDayLabel(poll.poll_metadata.generated_at);
+  const categories = categorySlices(poll.records);
+  const months = monthlyPublicationCounts(poll.records);
 
   return (
     <main id="main" className="page-enter">
       <section className="hero">
         <div className="hero-wash" aria-hidden="true" />
+        <div className="hero-sheen" aria-hidden="true" />
         <div className="wrap hero-grid">
           <div>
             <p className="eyebrow">Payment Services Act · MPI / SPI compliance intelligence</p>
+            <div className="gold-rule" aria-hidden="true" />
             <h1>Citation-grounded MAS monitoring for licensed payment institutions and the practices that advise them.</h1>
             <p className="hero-copy">
               MAS RegTech &amp; Policy-Mapping helps Major Payment Institutions, Standard Payment Institutions, and
@@ -36,30 +44,30 @@ export default async function HomePage() {
               </Link>
             </div>
           </div>
-          <aside className="hero-panel" aria-label="Verified snapshot figures">
+          <aside className="hero-panel glass-card" aria-label="Verified snapshot figures">
             <p className="eyebrow">Verified snapshot</p>
             <p className="snapshot-date">{formatSnapshotSgt(poll.poll_metadata.generated_at)}</p>
             <p className="mono snapshot-stamp">{poll.poll_metadata.generated_at}</p>
             <dl>
-              <div>
+              <div className="stat-tile">
                 <dt>
                   <AnimatedNumber value={poll.poll_metadata.record_count} />
                 </dt>
                 <dd>mas.gov.sg records</dd>
               </div>
-              <div>
+              <div className="stat-tile">
                 <dt>
                   <AnimatedNumber value={memosFile.memos.length} />
                 </dt>
                 <dd>2026 impact memos</dd>
               </div>
-              <div>
+              <div className="stat-tile">
                 <dt>
                   <AnimatedNumber value={snippetCount} />
                 </dt>
                 <dd>verbatim MAS snippets</dd>
               </div>
-              <div>
+              <div className="stat-tile">
                 <dt>
                   <AnimatedNumber value={mapping.mappings.length} />
                 </dt>
@@ -73,6 +81,20 @@ export default async function HomePage() {
       <section className="section notice-section">
         <div className="wrap">
           <FullDisclaimer />
+        </div>
+      </section>
+
+      <section className="section section-dark" id="snapshot-charts">
+        <div className="wrap">
+          <Reveal>
+            <p className="eyebrow">Verified snapshot</p>
+            <h2>Records by category and publication month.</h2>
+            <p className="section-copy">
+              Figures below are counted from the {poll.poll_metadata.record_count} verified mas.gov.sg records in the{" "}
+              {snapshotLabel} snapshot. This static demonstration does not refresh.
+            </p>
+          </Reveal>
+          <SnapshotCharts categories={categories} months={months} total={poll.poll_metadata.record_count} />
         </div>
       </section>
 
@@ -93,12 +115,37 @@ export default async function HomePage() {
               static demonstration does not refresh.
             </p>
           </Reveal>
+          {lead ? (
+            <Reveal>
+              <article className={`article-card lead-story tone-${categoryTone(lead.category)}`}>
+                <div className="article-band" />
+                <div className="article-meta">
+                  <span className={`cat tone-${categoryTone(lead.category)}`}>
+                    {CAT_NAMES[lead.category] || lead.category}
+                  </span>
+                  <Badge status={lead.binding_status} />
+                  <time dateTime={lead.date || undefined}>{lead.date}</time>
+                </div>
+                <h3>
+                  <MasLink href={lead.canonical_url || lead.url}>{lead.title}</MasLink>
+                </h3>
+                {lead.summary ? <p>{lead.summary}</p> : null}
+                <p className="article-foot">
+                  {lead.document_id ? <span className="mono">{lead.document_id}</span> : <span>Official source</span>}
+                  <span>{lead.date_label || "Date"}</span>
+                </p>
+              </article>
+            </Reveal>
+          ) : null}
           <div className="article-grid">
-            {latest.map((record, index) => (
+            {rest.map((record, index) => (
               <Reveal key={`${record.canonical_url}-${record.retrieved_at_sgt}`} delay={index * 60}>
-                <article className="article-card">
+                <article className={`article-card tone-${categoryTone(record.category)}`}>
+                  <div className="article-band" />
                   <div className="article-meta">
-                    <span className="cat">{CAT_NAMES[record.category] || record.category}</span>
+                    <span className={`cat tone-${categoryTone(record.category)}`}>
+                      {CAT_NAMES[record.category] || record.category}
+                    </span>
                     <Badge status={record.binding_status} />
                     <time dateTime={record.date || undefined}>{record.date}</time>
                   </div>
@@ -117,7 +164,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="section section-alt" id="memos-preview">
+      <section className="section section-dark" id="memos-preview">
         <div className="wrap">
           <Reveal>
             <div className="section-head">
@@ -133,11 +180,12 @@ export default async function HomePage() {
           <div className="memo-preview-grid">
             {memosFile.memos.map((memo, index) => (
               <Reveal key={memo.memo_id} delay={index * 50}>
-                <article className="article-card memo-preview">
+                <article className={`article-card memo-preview glass-card tone-${documentTone(memo.document_type)}`}>
+                  <div className="article-band" />
                   <div className="article-meta">
                     <span className="mono">{memo.memo_id}</span>
                     <Badge status={memo.binding_status} />
-                    <span className="cat">{memo.document_type}</span>
+                    <span className={`cat tone-${documentTone(memo.document_type)}`}>{memo.document_type}</span>
                   </div>
                   <h3>
                     <Link href="/memos">{memo.title}</Link>
@@ -184,14 +232,14 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="section section-alt" id="capabilities">
+      <section className="section section-dark" id="capabilities">
         <div className="wrap">
           <Reveal>
             <p className="eyebrow">Product capabilities</p>
             <h2>Three working views for regulatory review.</h2>
           </Reveal>
           <div className="capability-grid">
-            <article>
+            <article className="glass-card">
               <p className="cap-kicker">01 · Radar</p>
               <h3>MAS Radar</h3>
               <p>
@@ -200,7 +248,7 @@ export default async function HomePage() {
               </p>
               <Link href="/radar">Open MAS Radar</Link>
             </article>
-            <article>
+            <article className="glass-card">
               <p className="cap-kicker">02 · Memos</p>
               <h3>Impact Memos</h3>
               <p>
@@ -209,7 +257,7 @@ export default async function HomePage() {
               </p>
               <Link href="/memos">Open Impact Memos</Link>
             </article>
-            <article>
+            <article className="glass-card">
               <p className="cap-kicker">03 · Mapping</p>
               <h3>Policy-Mapping</h3>
               <p>

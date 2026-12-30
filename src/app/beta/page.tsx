@@ -11,10 +11,17 @@ export const metadata: Metadata = {
 export default function BetaPage() {
   return (
     <main id="main" className="app-main page-enter">
+      <header className="product-hero">
+        <div className="wrap">
+          <p className="eyebrow">Unpaid design-partner beta</p>
+          <div className="gold-rule" aria-hidden="true" />
+          <h1>Request 14-Day Beta Pilot</h1>
+        </div>
+      </header>
       <div className="wrap beta-layout">
         <section>
           <p className="eyebrow">Unpaid design-partner beta</p>
-          <h1>Request 14-Day Beta Pilot</h1>
+          <h1 className="sr-only">Request 14-Day Beta Pilot</h1>
           <p className="lede">
             This hosted demonstration is offered as an unpaid technical design-partner beta for MPI / SPI MLROs and
             boutique Singapore compliance consultancies. The verified pilot pack describes a 14–30 day evaluation window.

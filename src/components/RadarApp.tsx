@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { AnimatedNumber } from "@/components/AnimatedNumber";
 import { Badge, Hash, MasLink, Toast, val } from "@/components/ui";
+import { categoryTone } from "@/lib/palette";
 import { CAT_NAMES, type PollFile, type PollRecord } from "@/lib/types";
 
 export function RadarApp({ poll }: { poll: PollFile }) {
@@ -143,7 +144,7 @@ export function RadarApp({ poll }: { poll: PollFile }) {
               filteredRecords.map((r) => (
                 <tr key={`${r.canonical_url}-${r.retrieved_at_sgt}`} className="radar-row" onClick={() => setInspect(r)}>
                   <td>
-                    <span className="cat">{CAT_NAMES[r.category] || r.category}</span>
+                    <span className={`cat tone-${categoryTone(r.category)}`}>{CAT_NAMES[r.category] || r.category}</span>
                   </td>
                   <td className="mono">{val(r.document_id)}</td>
                   <td>
@@ -174,7 +175,7 @@ export function RadarApp({ poll }: { poll: PollFile }) {
         {filteredRecords.map((r) => (
           <article className="mcard" key={`m-${r.canonical_url}-${r.retrieved_at_sgt}`}>
             <div className="mcard-meta">
-              <span className="cat">{CAT_NAMES[r.category] || r.category}</span>
+              <span className={`cat tone-${categoryTone(r.category)}`}>{CAT_NAMES[r.category] || r.category}</span>
               <Badge status={r.binding_status} />
             </div>
             <MasLink href={r.canonical_url || r.url}>

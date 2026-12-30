@@ -13,9 +13,14 @@ export default async function MemosPage() {
   const { memosFile } = await loadDemoData();
   return (
     <main id="main" className="app-main page-enter">
+      <header className="product-hero">
+        <div className="wrap">
+          <p className="eyebrow">Product</p>
+          <div className="gold-rule" aria-hidden="true" />
+          <h1>2026 Impact Memos</h1>
+        </div>
+      </header>
       <div className="wrap">
-        <p className="eyebrow">Product</p>
-        <h1>2026 Impact Memos</h1>
         <FullDisclaimer />
         <MemosApp memosFile={memosFile} />
       </div>
