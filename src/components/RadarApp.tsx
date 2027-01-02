@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { AnimatedNumber } from "@/components/AnimatedNumber";
-import { Badge, Hash, MasLink, Toast, val } from "@/components/ui";
+import { Badge, MasLink, val } from "@/components/ui";
+import { bindingLabel } from "@/lib/labels";
 import { categoryTone } from "@/lib/palette";
 import { CAT_NAMES, type PollFile, type PollRecord } from "@/lib/types";
 
@@ -12,7 +13,6 @@ export function RadarApp({ poll }: { poll: PollFile }) {
   const [query, setQuery] = useState("");
   const [sortDir, setSortDir] = useState<"desc" | "asc">("desc");
   const [inspect, setInspect] = useState<PollRecord | null>(null);
-  const [toast, setToast] = useState(false);
   const records = poll.records;
 
   useEffect(() => {
@@ -23,15 +23,6 @@ export function RadarApp({ poll }: { poll: PollFile }) {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [inspect]);
-
-  function copyText(text: string) {
-    const done = () => {
-      setToast(true);
-      window.setTimeout(() => setToast(false), 1200);
-    };
-    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, done);
-    else done();
-  }
 
   const filteredRecords = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -66,13 +57,13 @@ export function RadarApp({ poll }: { poll: PollFile }) {
           <div className="n">
             <AnimatedNumber value={poll.poll_metadata.records_by_document_type.Notices} />
           </div>
-          <div className="l">Notices · BINDING</div>
+          <div className="l">Notices · Binding</div>
         </div>
         <div className="kpi">
           <div className="n">
             <AnimatedNumber value={poll.poll_metadata.records_by_document_type.Consultations} />
           </div>
-          <div className="l">Consultations · NON_BINDING_CONSULTATION</div>
+          <div className="l">Consultations · Non-binding</div>
         </div>
         <div className="kpi">
           <div className="n">
@@ -95,10 +86,10 @@ export function RadarApp({ poll }: { poll: PollFile }) {
         <label htmlFor="f-bind">Binding status</label>
         <select id="f-bind" value={bind} onChange={(e) => setBind(e.target.value)}>
           <option value="">All binding statuses</option>
-          <option value="BINDING">BINDING</option>
-          <option value="GUIDANCE">GUIDANCE</option>
-          <option value="NON_BINDING_CONSULTATION">NON_BINDING_CONSULTATION</option>
-          <option value="ENFORCEMENT_RECORD">ENFORCEMENT_RECORD</option>
+          <option value="BINDING">{bindingLabel("BINDING")}</option>
+          <option value="GUIDANCE">{bindingLabel("GUIDANCE")}</option>
+          <option value="NON_BINDING_CONSULTATION">{bindingLabel("NON_BINDING_CONSULTATION")}</option>
+          <option value="ENFORCEMENT_RECORD">{bindingLabel("ENFORCEMENT_RECORD")}</option>
         </select>
         <label htmlFor="f-sort">Sort by date</label>
         <select id="f-sort" value={sortDir} onChange={(e) => setSortDir(e.target.value as "desc" | "asc")}>
@@ -128,21 +119,19 @@ export function RadarApp({ poll }: { poll: PollFile }) {
               <th>Title / Official link</th>
               <th>Binding status</th>
               <th>Date</th>
-              <th>Retrieved (SGT)</th>
-              <th>source_sha256</th>
-              <th>canonical_content_sha256</th>
+              <th>Details</th>
             </tr>
           </thead>
           <tbody>
             {filteredRecords.length === 0 ? (
               <tr>
-                <td colSpan={8} className="small">
+                <td colSpan={6} className="small">
                   No records match the current filters.
                 </td>
               </tr>
             ) : (
               filteredRecords.map((r) => (
-                <tr key={`${r.canonical_url}-${r.retrieved_at_sgt}`} className="radar-row" onClick={() => setInspect(r)}>
+                <tr key={`${r.canonical_url}-${r.retrieved_at_sgt}`} className="radar-row">
                   <td>
                     <span className={`cat tone-${categoryTone(r.category)}`}>{CAT_NAMES[r.category] || r.category}</span>
                   </td>
@@ -158,12 +147,10 @@ export function RadarApp({ poll }: { poll: PollFile }) {
                     {val(r.date)}
                     <div className="small">{r.date_label || ""}</div>
                   </td>
-                  <td className="mono small">{val(r.retrieved_at_sgt)}</td>
                   <td>
-                    <Hash value={r.source_sha256} onCopy={copyText} />
-                  </td>
-                  <td>
-                    <Hash value={r.canonical_content_sha256} onCopy={copyText} />
+                    <button type="button" className="btn-small secondary" onClick={() => setInspect(r)}>
+                      Inspect
+                    </button>
                   </td>
                 </tr>
               ))
@@ -185,7 +172,7 @@ export function RadarApp({ poll }: { poll: PollFile }) {
               <strong>{r.title}</strong>
             </MasLink>
             <div className="small">
-              {val(r.document_id)} · {val(r.date)} · {val(r.retrieved_at_sgt)}
+              {val(r.document_id)} · {val(r.date)}
             </div>
             {r.summary ? <p className="small">{r.summary}</p> : null}
             <button type="button" className="btn secondary" onClick={() => setInspect(r)}>
@@ -195,8 +182,7 @@ export function RadarApp({ poll }: { poll: PollFile }) {
         ))}
       </div>
       <p className="small note">
-        Snapshot generated {poll.poll_metadata.generated_at}. Hashes are truncated for display; click a hash to copy the
-        full value, or open a record to inspect the SHA-256 hash and SGT timestamp. Official links open the corresponding
+        Open a record to inspect the SHA-256 hashes and SGT retrieval timestamp. Official links open the corresponding
         mas.gov.sg page.
       </p>
       {inspect ? (
@@ -242,7 +228,6 @@ export function RadarApp({ poll }: { poll: PollFile }) {
           </aside>
         </div>
       ) : null}
-      <Toast show={toast} />
     </>
   );
 }

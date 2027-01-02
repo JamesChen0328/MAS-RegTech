@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { Badge, MasLink, SignOffBlock, val } from "@/components/ui";
 import { SYNTHETIC_DEMO_POLICY_TAG } from "@/lib/copy";
+import { gapLabel, signOffLabel } from "@/lib/labels";
 import type { MappingFile, MemosFile } from "@/lib/types";
 
 function csvEscape(value: unknown): string {
@@ -101,7 +102,7 @@ export function MappingApp({ mapping, memosFile }: { mapping: MappingFile; memos
           <option value="">All gap statuses</option>
           {[...new Set(maps.map((r) => r.gap_status))].sort().map((status) => (
             <option key={status} value={status}>
-              {status}
+              {gapLabel(status)}
             </option>
           ))}
         </select>
@@ -121,149 +122,82 @@ export function MappingApp({ mapping, memosFile }: { mapping: MappingFile; memos
           {filteredMaps.length} of {maps.length} rows
         </span>
       </div>
-      <div className="card tablewrap desktop-table">
-        <table className="mapping-table">
-          <thead>
-            <tr>
-              <th>Mapping</th>
-              <th>Synthetic internal policy clause</th>
-              <th>Impacted MAS clause / memo</th>
-              <th>Gap status</th>
-              <th>Recommended update</th>
-              <th>Verbatim evidence citations</th>
-              <th>Audit-log sign-off</th>
-            </tr>
-          </thead>
-          <tbody>
-            {filteredMaps.length === 0 ? (
-              <tr>
-                <td colSpan={7} className="small">
-                  No rows match the current filters.
-                </td>
-              </tr>
-            ) : (
-              filteredMaps.map((r) => {
-                const c = checklist[r.synthetic_clause_ref];
-                const a = r.audit_log || {};
-                return (
-                  <tr key={r.mapping_id}>
-                    <td className="mono">
-                      {r.mapping_id}
-                      <div>
-                        <Badge status={r.binding_status} />
-                      </div>
-                    </td>
-                    <td>
-                      <strong>{r.synthetic_clause_ref}</strong>
-                      {c ? <div className="small">{c.current_control_text}</div> : null}
-                      <div className="small">
-                        {r.synthetic_policy_id} · {SYNTHETIC_DEMO_POLICY_TAG}
-                      </div>
-                    </td>
-                    <td>
-                      <span className="mono">{r.mas_memo_id}</span> {val(r.mas_document_id)}
-                      <div className="small">{r.mas_reference}</div>
-                      <MasLink href={r.canonical_url}>official mas.gov.sg source</MasLink>
-                    </td>
-                    <td>
-                      <span className={`badge g-${r.gap_status}`}>{r.gap_status}</span>
-                      <div className="small">{r.gap_rationale}</div>
-                    </td>
-                    <td>{r.recommended_policy_update}</td>
-                    <td>
-                      {(r.evidence_snippet_ids || []).map((id) => {
-                        const x = evidenceIndex[`${r.mas_memo_id}/${id}`];
-                        if (!x) {
-                          return (
-                            <div className="small" key={id}>
-                              {r.mas_memo_id}/{id}
-                            </div>
-                          );
-                        }
-                        return (
-                          <div className="ev" key={id}>
-                            <blockquote>“{x.e.verbatim_text}”</blockquote>
-                            <div className="small">
-                              <strong>
-                                {r.mas_memo_id}/{id}
-                              </strong>{" "}
-                              · {x.e.reference} · <MasLink href={sourceUrl(x.m, x.e.source_file)}>official source</MasLink>
-                            </div>
-                          </div>
-                        );
-                      })}
-                    </td>
-                    <td>
-                      <span className="badge">{a.sign_off_status || "—"}</span>
-                      <div className="small">
-                        Reviewer: {a.mlro_reviewer || "unassigned"}
-                        <br />
-                        Signed off: {a.signed_off_at || "—"}
-                        <br />
-                        Trail: <span className="mono">{a.audit_trail_id || "—"}</span>
-                        {a.evidence_notes ? (
-                          <>
-                            <br />
-                            {a.evidence_notes}
-                          </>
-                        ) : null}
-                      </div>
-                    </td>
-                  </tr>
-                );
-              })
-            )}
-          </tbody>
-        </table>
-      </div>
-      <div className="mobile-cards">
+      <div className="mapping-list">
         {filteredMaps.length === 0 ? <p className="empty-state">No rows match the current filters.</p> : null}
         {filteredMaps.map((r) => {
           const c = checklist[r.synthetic_clause_ref];
+          const a = r.audit_log || {};
           return (
-            <article className="mcard" key={`mm-${r.mapping_id}`}>
-              <div className="mcard-meta">
+            <article className="mapping-row" key={r.mapping_id}>
+              <div className="mapping-row-head">
                 <span className="mono">{r.mapping_id}</span>
-                <span className={`badge g-${r.gap_status}`}>{r.gap_status}</span>
+                <span className={`badge g-${r.gap_status}`} data-gap={r.gap_status}>
+                  {gapLabel(r.gap_status)}
+                </span>
                 <Badge status={r.binding_status} />
+                <span className="badge">{signOffLabel(a.sign_off_status || "")}</span>
               </div>
-              <strong>{r.synthetic_clause_ref}</strong>
-              <div className="small">
-                {r.synthetic_policy_id} · {SYNTHETIC_DEMO_POLICY_TAG}
-              </div>
-              {c ? <p className="small">{c.current_control_text}</p> : null}
+              <h2>{r.synthetic_clause_ref}</h2>
               <p className="small">
-                {r.mas_memo_id} · {r.mas_reference}
+                {r.synthetic_policy_id} · {SYNTHETIC_DEMO_POLICY_TAG}
+              </p>
+              {c ? <p>{c.current_control_text}</p> : null}
+              <p className="small">
+                {r.mas_memo_id} · {val(r.mas_document_id)} · {r.mas_reference}
               </p>
               <p>{r.gap_rationale}</p>
-              <p className="small">{r.recommended_policy_update}</p>
-              {(r.evidence_snippet_ids || []).map((id) => {
-                const x = evidenceIndex[`${r.mas_memo_id}/${id}`];
-                if (!x) {
+              <details className="record-detail">
+                <summary>Evidence, recommendation, and record details</summary>
+                <p>{r.recommended_policy_update}</p>
+                {(r.evidence_snippet_ids || []).map((id) => {
+                  const x = evidenceIndex[`${r.mas_memo_id}/${id}`];
+                  if (!x) {
+                    return (
+                      <div className="small" key={id}>
+                        {r.mas_memo_id}/{id}
+                      </div>
+                    );
+                  }
                   return (
-                    <div className="small" key={id}>
-                      {r.mas_memo_id}/{id}
+                    <div className="ev" key={id}>
+                      <blockquote>“{x.e.verbatim_text}”</blockquote>
+                      <div className="small">
+                        <strong>
+                          {r.mas_memo_id}/{id}
+                        </strong>{" "}
+                        · {x.e.reference} · <MasLink href={sourceUrl(x.m, x.e.source_file)}>official source</MasLink>
+                      </div>
                     </div>
                   );
-                }
-                return (
-                  <div className="ev" key={id}>
-                    <blockquote>“{x.e.verbatim_text}”</blockquote>
-                    <div className="small">
-                      <strong>
-                        {r.mas_memo_id}/{id}
-                      </strong>{" "}
-                      · {x.e.reference} · <MasLink href={sourceUrl(x.m, x.e.source_file)}>official source</MasLink>
-                    </div>
+                })}
+                <div className="meta">
+                  <div>
+                    <span className="k">Reviewer</span>
+                    {a.mlro_reviewer || "unassigned"}
                   </div>
-                );
-              })}
-              <div className="small">
-                {r.audit_log?.sign_off_status || "—"} · Reviewer: {r.audit_log?.mlro_reviewer || "unassigned"} · Signed
-                off: {r.audit_log?.signed_off_at || "—"} · Trail:{" "}
-                <span className="mono">{r.audit_log?.audit_trail_id || "—"}</span>
-              </div>
-              <MasLink href={r.canonical_url}>official mas.gov.sg source</MasLink>
+                  <div>
+                    <span className="k">Signed off</span>
+                    {a.signed_off_at || "—"}
+                  </div>
+                  <div>
+                    <span className="k">Audit trail</span>
+                    <span className="mono">{a.audit_trail_id || "—"}</span>
+                  </div>
+                  <div>
+                    <span className="k">Retrieved (SGT)</span>
+                    <span className="mono">{r.retrieved_at_sgt}</span>
+                  </div>
+                  <div>
+                    <span className="k">source_sha256</span>
+                    <span className="mono">{r.source_sha256}</span>
+                  </div>
+                  <div>
+                    <span className="k">Official source</span>
+                    <MasLink href={r.canonical_url}>official mas.gov.sg source</MasLink>
+                  </div>
+                </div>
+                {a.evidence_notes ? <p className="small">{a.evidence_notes}</p> : null}
+              </details>
             </article>
           );
         })}

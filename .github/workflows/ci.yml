@@ -3,7 +3,6 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [main]
 
 permissions:
   contents: read
@@ -28,3 +27,12 @@ jobs:
         env:
           NEXT_PUBLIC_BASE_PATH: /MAS-RegTech
         run: npm run build
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run browser tests
+        env:
+          NEXT_PUBLIC_BASE_PATH: /MAS-RegTech
+          CI: true
+        run: npm run test:e2e

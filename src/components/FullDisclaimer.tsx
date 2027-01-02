@@ -15,9 +15,11 @@ function DisclaimerBody() {
 
 export function FullDisclaimer() {
   return (
-    <aside className="full-banner" role="note">
-      <strong className="notice-title">{FULL_DISCLAIMER_HEADING}</strong>
-      <DisclaimerBody />
-    </aside>
+    <details className="full-banner">
+      <summary className="notice-title">{FULL_DISCLAIMER_HEADING}</summary>
+      <div className="full-banner-body" role="note">
+        <DisclaimerBody />
+      </div>
+    </details>
   );
 }

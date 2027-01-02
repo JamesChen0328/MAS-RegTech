@@ -2,17 +2,109 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { COMPACT_DISCLAIMER } from "@/lib/copy";
 import { Wordmark } from "@/components/Wordmark";
 
-const NAV = [
-  { href: "/", label: "Overview" },
-  { href: "/radar", label: "MAS Radar" },
-  { href: "/memos", label: "Impact Memos" },
-  { href: "/mapping", label: "Policy-Mapping" },
-  { href: "/beta", label: "Beta programme" },
+type NavItem = { href: string; label: string };
+type NavGroup = { id: string; label: string; items: NavItem[] };
+
+const GROUPS: NavGroup[] = [
+  {
+    id: "product",
+    label: "Product",
+    items: [
+      { href: "/radar", label: "MAS Radar" },
+      { href: "/memos", label: "Impact Memos" },
+      { href: "/mapping", label: "Policy-Mapping" },
+    ],
+  },
+  {
+    id: "insights",
+    label: "Insights",
+    items: [
+      { href: "/insights", label: "Snapshot charts" },
+      { href: "/how-it-works", label: "How it works" },
+    ],
+  },
+  {
+    id: "about",
+    label: "About",
+    items: [{ href: "/methodology", label: "Methodology and sources" }],
+  },
 ];
+
+function normalizePath(pathname: string) {
+  return pathname.endsWith("/") && pathname !== "/" ? pathname.slice(0, -1) : pathname;
+}
+
+function isCurrent(pathname: string, href: string) {
+  const path = normalizePath(pathname);
+  return href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`);
+}
+
+function NavDropdown({
+  group,
+  pathname,
+  onNavigate,
+}: {
+  group: NavGroup;
+  pathname: string;
+  onNavigate?: () => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const menuId = useId();
+  const active = group.items.some((item) => isCurrent(pathname, item.href));
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointer = (event: MouseEvent | TouchEvent) => {
+      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("mousedown", onPointer);
+    document.addEventListener("touchstart", onPointer);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onPointer);
+      document.removeEventListener("touchstart", onPointer);
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  return (
+    <div className={`nav-group${open ? " open" : ""}`} ref={rootRef}>
+      <button
+        type="button"
+        className="nav-group-toggle"
+        aria-expanded={open}
+        aria-controls={menuId}
+        aria-current={active ? "true" : undefined}
+        onClick={() => setOpen((value) => !value)}
+      >
+        {group.label}
+      </button>
+      <div id={menuId} className="nav-menu" hidden={!open}>
+        {group.items.map((item) => (
+          <Link
+            key={item.href}
+            href={item.href}
+            aria-current={isCurrent(pathname, item.href) ? "page" : undefined}
+            onClick={() => {
+              setOpen(false);
+              onNavigate?.();
+            }}
+          >
+            {item.label}
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 function NavLinks({
   pathname,
@@ -23,20 +115,12 @@ function NavLinks({
 }) {
   return (
     <>
-      {NAV.map((item) => {
-        const path = pathname.endsWith("/") && pathname !== "/" ? pathname.slice(0, -1) : pathname;
-        const current = item.href === "/" ? path === "/" : path === item.href || path.startsWith(`${item.href}/`);
-        return (
-          <Link
-            key={item.href}
-            href={item.href}
-            aria-current={current ? "page" : undefined}
-            onClick={onNavigate}
-          >
-            {item.label}
-          </Link>
-        );
-      })}
+      <Link href="/" aria-current={isCurrent(pathname, "/") ? "page" : undefined} onClick={onNavigate}>
+        Overview
+      </Link>
+      {GROUPS.map((group) => (
+        <NavDropdown key={group.id} group={group} pathname={pathname} onNavigate={onNavigate} />
+      ))}
       <Link className="btn btn-small" href="/beta" onClick={onNavigate}>
         Request beta access
       </Link>

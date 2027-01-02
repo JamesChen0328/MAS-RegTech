@@ -1,6 +1,7 @@
 "use client";
 
 import { isMasUrl } from "@/lib/mas-url";
+import { bindingLabel } from "@/lib/labels";
 
 export function MasLink({ href, children }: { href?: string | null; children: React.ReactNode }) {
   if (!isMasUrl(href)) return <span>{children}</span>;
@@ -12,7 +13,11 @@ export function MasLink({ href, children }: { href?: string | null; children: Re
 }
 
 export function Badge({ status }: { status: string }) {
-  return <span className={`badge b-${status}`}>{status}</span>;
+  return (
+    <span className={`badge b-${status}`} data-status={status}>
+      {bindingLabel(status)}
+    </span>
+  );
 }
 
 export function Hash({ value, onCopy }: { value?: string | null; onCopy: (text: string) => void }) {

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { COMPACT_DISCLAIMER } from "@/lib/copy";
-import { FullDisclaimer } from "@/components/FullDisclaimer";
 import { Wordmark } from "@/components/Wordmark";
 
 export function SiteFooter() {
@@ -15,11 +14,8 @@ export function SiteFooter() {
           </p>
         </div>
         <div>
-          <h2>Sitemap</h2>
+          <h2>Product</h2>
           <ul>
-            <li>
-              <Link href="/">Overview</Link>
-            </li>
             <li>
               <Link href="/radar">MAS Radar</Link>
             </li>
@@ -32,31 +28,32 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h2>Beta programme</h2>
+          <h2>Insights</h2>
           <ul>
             <li>
-              <Link href="/beta">Request unpaid design-partner access</Link>
+              <Link href="/insights">Snapshot charts</Link>
             </li>
-            <li>S$0 fees, zero invoicing, zero commercial obligation</li>
+            <li>
+              <Link href="/how-it-works">How it works</Link>
+            </li>
+            <li>
+              <Link href="/methodology">Methodology and sources</Link>
+            </li>
           </ul>
         </div>
         <div>
-          <h2>Data sources</h2>
+          <h2>Beta programme</h2>
           <ul>
             <li>
-              Official publications on{" "}
-              <a href="https://www.mas.gov.sg/" target="_blank" rel="noopener noreferrer">
-                mas.gov.sg
-              </a>
+              <Link href="/beta">Request unpaid access</Link>
             </li>
-            <li>Verified snapshot retrieved 27 December 2026 (SGT)</li>
-            <li>Policy matrix labelled SYNTHETIC DEMO POLICY</li>
+            <li>S$0 fees, zero invoicing, zero commercial obligation</li>
           </ul>
         </div>
       </div>
       <div className="wrap footer-legal">
         <p className="compact-foot">{COMPACT_DISCLAIMER}</p>
-        <FullDisclaimer />
+        <p className="footer-credit">Built by James Chen</p>
       </div>
     </footer>
   );

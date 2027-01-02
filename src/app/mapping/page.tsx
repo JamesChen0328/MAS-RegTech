@@ -19,8 +19,7 @@ export default async function MappingPage() {
           <div className="gold-rule" aria-hidden="true" />
           <h1>Policy-Mapping Matrix</h1>
           <p className="lede">
-            A clearly labelled synthetic MPI sample showing how MAS publications can be mapped to internal policy clauses
-            for human review.
+            A worked example on labelled SYNTHETIC DEMO POLICY data only.
           </p>
         </div>
       </header>

@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { FullDisclaimer } from "@/components/FullDisclaimer";
 import { Badge, Hash, MasLink, SignOffBlock, Toast, val } from "@/components/ui";
 import { documentTone } from "@/lib/palette";
 import type { Memo, MemosFile } from "@/lib/types";
@@ -65,7 +64,6 @@ export function MemosApp({ memosFile }: { memosFile: MemosFile }) {
             <span className={`cat tone-${documentTone(m.document_type)}`}>{m.document_type}</span>
           </summary>
           <div className="body">
-            <FullDisclaimer />
             <div className="meta">
               <div>
                 <span className="k">Official source</span>
@@ -103,15 +101,20 @@ export function MemosApp({ memosFile }: { memosFile: MemosFile }) {
                 <span className="k">Themes</span>
                 {(m.themes || []).join(", ")}
               </div>
-              <div>
-                <span className="k">Retrieved (SGT)</span>
-                <span className="mono">{val(m.retrieved_at_sgt)}</span>
-              </div>
-              <div>
-                <span className="k">source_sha256</span>
-                <Hash value={m.source_sha256} onCopy={copyText} />
-              </div>
             </div>
+            <details className="record-detail">
+              <summary>Record details</summary>
+              <div className="meta">
+                <div>
+                  <span className="k">Retrieved (SGT)</span>
+                  <span className="mono">{val(m.retrieved_at_sgt)}</span>
+                </div>
+                <div>
+                  <span className="k">source_sha256</span>
+                  <Hash value={m.source_sha256} onCopy={copyText} />
+                </div>
+              </div>
+            </details>
             <h3>Change summary</h3>
             {renderUnknown(m.change_summary)}
             <h3>Board / Risk Committee Impact Memo</h3>
